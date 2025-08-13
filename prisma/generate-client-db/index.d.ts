@@ -168,6 +168,21 @@ export type servicesetting_illnesstype = $Result.DefaultSelection<Prisma.$servic
  * 
  */
 export type packagebundle = $Result.DefaultSelection<Prisma.$packagebundlePayload>
+/**
+ * Model policynumbertransactions
+ * 
+ */
+export type policynumbertransactions = $Result.DefaultSelection<Prisma.$policynumbertransactionsPayload>
+/**
+ * Model temp_request_billingsubmission
+ * 
+ */
+export type temp_request_billingsubmission = $Result.DefaultSelection<Prisma.$temp_request_billingsubmissionPayload>
+/**
+ * Model temp_request_billingsubmission_process
+ * 
+ */
+export type temp_request_billingsubmission_process = $Result.DefaultSelection<Prisma.$temp_request_billingsubmission_processPayload>
 
 /**
  * ##  Prisma Client ʲˢ
@@ -601,6 +616,36 @@ export class PrismaClient<
     * ```
     */
   get packagebundle(): Prisma.packagebundleDelegate<ExtArgs>;
+
+  /**
+   * `prisma.policynumbertransactions`: Exposes CRUD operations for the **policynumbertransactions** model.
+    * Example usage:
+    * ```ts
+    * // Fetch zero or more Policynumbertransactions
+    * const policynumbertransactions = await prisma.policynumbertransactions.findMany()
+    * ```
+    */
+  get policynumbertransactions(): Prisma.policynumbertransactionsDelegate<ExtArgs>;
+
+  /**
+   * `prisma.temp_request_billingsubmission`: Exposes CRUD operations for the **temp_request_billingsubmission** model.
+    * Example usage:
+    * ```ts
+    * // Fetch zero or more Temp_request_billingsubmissions
+    * const temp_request_billingsubmissions = await prisma.temp_request_billingsubmission.findMany()
+    * ```
+    */
+  get temp_request_billingsubmission(): Prisma.temp_request_billingsubmissionDelegate<ExtArgs>;
+
+  /**
+   * `prisma.temp_request_billingsubmission_process`: Exposes CRUD operations for the **temp_request_billingsubmission_process** model.
+    * Example usage:
+    * ```ts
+    * // Fetch zero or more Temp_request_billingsubmission_processes
+    * const temp_request_billingsubmission_processes = await prisma.temp_request_billingsubmission_process.findMany()
+    * ```
+    */
+  get temp_request_billingsubmission_process(): Prisma.temp_request_billingsubmission_processDelegate<ExtArgs>;
 }
 
 export namespace Prisma {
@@ -1072,7 +1117,10 @@ export namespace Prisma {
     preauthnotetransactions: 'preauthnotetransactions',
     prebillingtransactions: 'prebillingtransactions',
     servicesetting_illnesstype: 'servicesetting_illnesstype',
-    packagebundle: 'packagebundle'
+    packagebundle: 'packagebundle',
+    policynumbertransactions: 'policynumbertransactions',
+    temp_request_billingsubmission: 'temp_request_billingsubmission',
+    temp_request_billingsubmission_process: 'temp_request_billingsubmission_process'
   };
 
   export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -1088,7 +1136,7 @@ export namespace Prisma {
 
   export type TypeMap<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs, ClientOptions = {}> = {
     meta: {
-      modelProps: "accidentcauseover45days" | "accidentplace" | "accidenttransactions" | "causeofinjurydetail" | "causeofinjuryside" | "causeofinjurywoundtype" | "claimants" | "claimdocuments" | "claimstatus" | "diagnosistypemapping" | "documenttype" | "idtype" | "illnesssurgery" | "illnesstype" | "injurydetail" | "insurers" | "medicaltransactions" | "policytype" | "proceduretransactions" | "servicesetting" | "transactionclaim" | "transactionclaimstatus" | "anesthesialist" | "indicationsforadmission" | "opeartionispackage" | "concurrentnotetransactions" | "diagnosistransactions" | "preauthnotetransactions" | "prebillingtransactions" | "servicesetting_illnesstype" | "packagebundle"
+      modelProps: "accidentcauseover45days" | "accidentplace" | "accidenttransactions" | "causeofinjurydetail" | "causeofinjuryside" | "causeofinjurywoundtype" | "claimants" | "claimdocuments" | "claimstatus" | "diagnosistypemapping" | "documenttype" | "idtype" | "illnesssurgery" | "illnesstype" | "injurydetail" | "insurers" | "medicaltransactions" | "policytype" | "proceduretransactions" | "servicesetting" | "transactionclaim" | "transactionclaimstatus" | "anesthesialist" | "indicationsforadmission" | "opeartionispackage" | "concurrentnotetransactions" | "diagnosistransactions" | "preauthnotetransactions" | "prebillingtransactions" | "servicesetting_illnesstype" | "packagebundle" | "policynumbertransactions" | "temp_request_billingsubmission" | "temp_request_billingsubmission_process"
       txIsolationLevel: Prisma.TransactionIsolationLevel
     }
     model: {
@@ -3259,6 +3307,216 @@ export namespace Prisma {
           count: {
             args: Prisma.packagebundleCountArgs<ExtArgs>
             result: $Utils.Optional<PackagebundleCountAggregateOutputType> | number
+          }
+        }
+      }
+      policynumbertransactions: {
+        payload: Prisma.$policynumbertransactionsPayload<ExtArgs>
+        fields: Prisma.policynumbertransactionsFieldRefs
+        operations: {
+          findUnique: {
+            args: Prisma.policynumbertransactionsFindUniqueArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload> | null
+          }
+          findUniqueOrThrow: {
+            args: Prisma.policynumbertransactionsFindUniqueOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload>
+          }
+          findFirst: {
+            args: Prisma.policynumbertransactionsFindFirstArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload> | null
+          }
+          findFirstOrThrow: {
+            args: Prisma.policynumbertransactionsFindFirstOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload>
+          }
+          findMany: {
+            args: Prisma.policynumbertransactionsFindManyArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload>[]
+          }
+          create: {
+            args: Prisma.policynumbertransactionsCreateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload>
+          }
+          createMany: {
+            args: Prisma.policynumbertransactionsCreateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          createManyAndReturn: {
+            args: Prisma.policynumbertransactionsCreateManyAndReturnArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload>[]
+          }
+          delete: {
+            args: Prisma.policynumbertransactionsDeleteArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload>
+          }
+          update: {
+            args: Prisma.policynumbertransactionsUpdateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload>
+          }
+          deleteMany: {
+            args: Prisma.policynumbertransactionsDeleteManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          updateMany: {
+            args: Prisma.policynumbertransactionsUpdateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          upsert: {
+            args: Prisma.policynumbertransactionsUpsertArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$policynumbertransactionsPayload>
+          }
+          aggregate: {
+            args: Prisma.PolicynumbertransactionsAggregateArgs<ExtArgs>
+            result: $Utils.Optional<AggregatePolicynumbertransactions>
+          }
+          groupBy: {
+            args: Prisma.policynumbertransactionsGroupByArgs<ExtArgs>
+            result: $Utils.Optional<PolicynumbertransactionsGroupByOutputType>[]
+          }
+          count: {
+            args: Prisma.policynumbertransactionsCountArgs<ExtArgs>
+            result: $Utils.Optional<PolicynumbertransactionsCountAggregateOutputType> | number
+          }
+        }
+      }
+      temp_request_billingsubmission: {
+        payload: Prisma.$temp_request_billingsubmissionPayload<ExtArgs>
+        fields: Prisma.temp_request_billingsubmissionFieldRefs
+        operations: {
+          findUnique: {
+            args: Prisma.temp_request_billingsubmissionFindUniqueArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload> | null
+          }
+          findUniqueOrThrow: {
+            args: Prisma.temp_request_billingsubmissionFindUniqueOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload>
+          }
+          findFirst: {
+            args: Prisma.temp_request_billingsubmissionFindFirstArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload> | null
+          }
+          findFirstOrThrow: {
+            args: Prisma.temp_request_billingsubmissionFindFirstOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload>
+          }
+          findMany: {
+            args: Prisma.temp_request_billingsubmissionFindManyArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload>[]
+          }
+          create: {
+            args: Prisma.temp_request_billingsubmissionCreateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload>
+          }
+          createMany: {
+            args: Prisma.temp_request_billingsubmissionCreateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          createManyAndReturn: {
+            args: Prisma.temp_request_billingsubmissionCreateManyAndReturnArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload>[]
+          }
+          delete: {
+            args: Prisma.temp_request_billingsubmissionDeleteArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload>
+          }
+          update: {
+            args: Prisma.temp_request_billingsubmissionUpdateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload>
+          }
+          deleteMany: {
+            args: Prisma.temp_request_billingsubmissionDeleteManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          updateMany: {
+            args: Prisma.temp_request_billingsubmissionUpdateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          upsert: {
+            args: Prisma.temp_request_billingsubmissionUpsertArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmissionPayload>
+          }
+          aggregate: {
+            args: Prisma.Temp_request_billingsubmissionAggregateArgs<ExtArgs>
+            result: $Utils.Optional<AggregateTemp_request_billingsubmission>
+          }
+          groupBy: {
+            args: Prisma.temp_request_billingsubmissionGroupByArgs<ExtArgs>
+            result: $Utils.Optional<Temp_request_billingsubmissionGroupByOutputType>[]
+          }
+          count: {
+            args: Prisma.temp_request_billingsubmissionCountArgs<ExtArgs>
+            result: $Utils.Optional<Temp_request_billingsubmissionCountAggregateOutputType> | number
+          }
+        }
+      }
+      temp_request_billingsubmission_process: {
+        payload: Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>
+        fields: Prisma.temp_request_billingsubmission_processFieldRefs
+        operations: {
+          findUnique: {
+            args: Prisma.temp_request_billingsubmission_processFindUniqueArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload> | null
+          }
+          findUniqueOrThrow: {
+            args: Prisma.temp_request_billingsubmission_processFindUniqueOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload>
+          }
+          findFirst: {
+            args: Prisma.temp_request_billingsubmission_processFindFirstArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload> | null
+          }
+          findFirstOrThrow: {
+            args: Prisma.temp_request_billingsubmission_processFindFirstOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload>
+          }
+          findMany: {
+            args: Prisma.temp_request_billingsubmission_processFindManyArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload>[]
+          }
+          create: {
+            args: Prisma.temp_request_billingsubmission_processCreateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload>
+          }
+          createMany: {
+            args: Prisma.temp_request_billingsubmission_processCreateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          createManyAndReturn: {
+            args: Prisma.temp_request_billingsubmission_processCreateManyAndReturnArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload>[]
+          }
+          delete: {
+            args: Prisma.temp_request_billingsubmission_processDeleteArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload>
+          }
+          update: {
+            args: Prisma.temp_request_billingsubmission_processUpdateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload>
+          }
+          deleteMany: {
+            args: Prisma.temp_request_billingsubmission_processDeleteManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          updateMany: {
+            args: Prisma.temp_request_billingsubmission_processUpdateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          upsert: {
+            args: Prisma.temp_request_billingsubmission_processUpsertArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$temp_request_billingsubmission_processPayload>
+          }
+          aggregate: {
+            args: Prisma.Temp_request_billingsubmission_processAggregateArgs<ExtArgs>
+            result: $Utils.Optional<AggregateTemp_request_billingsubmission_process>
+          }
+          groupBy: {
+            args: Prisma.temp_request_billingsubmission_processGroupByArgs<ExtArgs>
+            result: $Utils.Optional<Temp_request_billingsubmission_processGroupByOutputType>[]
+          }
+          count: {
+            args: Prisma.temp_request_billingsubmission_processCountArgs<ExtArgs>
+            result: $Utils.Optional<Temp_request_billingsubmission_processCountAggregateOutputType> | number
           }
         }
       }
@@ -36743,6 +37001,2998 @@ export namespace Prisma {
 
 
   /**
+   * Model policynumbertransactions
+   */
+
+  export type AggregatePolicynumbertransactions = {
+    _count: PolicynumbertransactionsCountAggregateOutputType | null
+    _avg: PolicynumbertransactionsAvgAggregateOutputType | null
+    _sum: PolicynumbertransactionsSumAggregateOutputType | null
+    _min: PolicynumbertransactionsMinAggregateOutputType | null
+    _max: PolicynumbertransactionsMaxAggregateOutputType | null
+  }
+
+  export type PolicynumbertransactionsAvgAggregateOutputType = {
+    id: number | null
+  }
+
+  export type PolicynumbertransactionsSumAggregateOutputType = {
+    id: number | null
+  }
+
+  export type PolicynumbertransactionsMinAggregateOutputType = {
+    id: number | null
+    refid: string | null
+    hn: string | null
+    vn: string | null
+    policynumber: string | null
+    rulenumber: string | null
+    planname: string | null
+    policynumbertype: string | null
+    messageth: string | null
+  }
+
+  export type PolicynumbertransactionsMaxAggregateOutputType = {
+    id: number | null
+    refid: string | null
+    hn: string | null
+    vn: string | null
+    policynumber: string | null
+    rulenumber: string | null
+    planname: string | null
+    policynumbertype: string | null
+    messageth: string | null
+  }
+
+  export type PolicynumbertransactionsCountAggregateOutputType = {
+    id: number
+    refid: number
+    hn: number
+    vn: number
+    policynumber: number
+    rulenumber: number
+    planname: number
+    policynumbertype: number
+    messageth: number
+    _all: number
+  }
+
+
+  export type PolicynumbertransactionsAvgAggregateInputType = {
+    id?: true
+  }
+
+  export type PolicynumbertransactionsSumAggregateInputType = {
+    id?: true
+  }
+
+  export type PolicynumbertransactionsMinAggregateInputType = {
+    id?: true
+    refid?: true
+    hn?: true
+    vn?: true
+    policynumber?: true
+    rulenumber?: true
+    planname?: true
+    policynumbertype?: true
+    messageth?: true
+  }
+
+  export type PolicynumbertransactionsMaxAggregateInputType = {
+    id?: true
+    refid?: true
+    hn?: true
+    vn?: true
+    policynumber?: true
+    rulenumber?: true
+    planname?: true
+    policynumbertype?: true
+    messageth?: true
+  }
+
+  export type PolicynumbertransactionsCountAggregateInputType = {
+    id?: true
+    refid?: true
+    hn?: true
+    vn?: true
+    policynumber?: true
+    rulenumber?: true
+    planname?: true
+    policynumbertype?: true
+    messageth?: true
+    _all?: true
+  }
+
+  export type PolicynumbertransactionsAggregateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which policynumbertransactions to aggregate.
+     */
+    where?: policynumbertransactionsWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of policynumbertransactions to fetch.
+     */
+    orderBy?: policynumbertransactionsOrderByWithRelationInput | policynumbertransactionsOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the start position
+     */
+    cursor?: policynumbertransactionsWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` policynumbertransactions from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` policynumbertransactions.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Count returned policynumbertransactions
+    **/
+    _count?: true | PolicynumbertransactionsCountAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to average
+    **/
+    _avg?: PolicynumbertransactionsAvgAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to sum
+    **/
+    _sum?: PolicynumbertransactionsSumAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the minimum value
+    **/
+    _min?: PolicynumbertransactionsMinAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the maximum value
+    **/
+    _max?: PolicynumbertransactionsMaxAggregateInputType
+  }
+
+  export type GetPolicynumbertransactionsAggregateType<T extends PolicynumbertransactionsAggregateArgs> = {
+        [P in keyof T & keyof AggregatePolicynumbertransactions]: P extends '_count' | 'count'
+      ? T[P] extends true
+        ? number
+        : GetScalarType<T[P], AggregatePolicynumbertransactions[P]>
+      : GetScalarType<T[P], AggregatePolicynumbertransactions[P]>
+  }
+
+
+
+
+  export type policynumbertransactionsGroupByArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    where?: policynumbertransactionsWhereInput
+    orderBy?: policynumbertransactionsOrderByWithAggregationInput | policynumbertransactionsOrderByWithAggregationInput[]
+    by: PolicynumbertransactionsScalarFieldEnum[] | PolicynumbertransactionsScalarFieldEnum
+    having?: policynumbertransactionsScalarWhereWithAggregatesInput
+    take?: number
+    skip?: number
+    _count?: PolicynumbertransactionsCountAggregateInputType | true
+    _avg?: PolicynumbertransactionsAvgAggregateInputType
+    _sum?: PolicynumbertransactionsSumAggregateInputType
+    _min?: PolicynumbertransactionsMinAggregateInputType
+    _max?: PolicynumbertransactionsMaxAggregateInputType
+  }
+
+  export type PolicynumbertransactionsGroupByOutputType = {
+    id: number
+    refid: string | null
+    hn: string | null
+    vn: string | null
+    policynumber: string | null
+    rulenumber: string | null
+    planname: string | null
+    policynumbertype: string | null
+    messageth: string | null
+    _count: PolicynumbertransactionsCountAggregateOutputType | null
+    _avg: PolicynumbertransactionsAvgAggregateOutputType | null
+    _sum: PolicynumbertransactionsSumAggregateOutputType | null
+    _min: PolicynumbertransactionsMinAggregateOutputType | null
+    _max: PolicynumbertransactionsMaxAggregateOutputType | null
+  }
+
+  type GetPolicynumbertransactionsGroupByPayload<T extends policynumbertransactionsGroupByArgs> = Prisma.PrismaPromise<
+    Array<
+      PickEnumerable<PolicynumbertransactionsGroupByOutputType, T['by']> &
+        {
+          [P in ((keyof T) & (keyof PolicynumbertransactionsGroupByOutputType))]: P extends '_count'
+            ? T[P] extends boolean
+              ? number
+              : GetScalarType<T[P], PolicynumbertransactionsGroupByOutputType[P]>
+            : GetScalarType<T[P], PolicynumbertransactionsGroupByOutputType[P]>
+        }
+      >
+    >
+
+
+  export type policynumbertransactionsSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    refid?: boolean
+    hn?: boolean
+    vn?: boolean
+    policynumber?: boolean
+    rulenumber?: boolean
+    planname?: boolean
+    policynumbertype?: boolean
+    messageth?: boolean
+  }, ExtArgs["result"]["policynumbertransactions"]>
+
+  export type policynumbertransactionsSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    refid?: boolean
+    hn?: boolean
+    vn?: boolean
+    policynumber?: boolean
+    rulenumber?: boolean
+    planname?: boolean
+    policynumbertype?: boolean
+    messageth?: boolean
+  }, ExtArgs["result"]["policynumbertransactions"]>
+
+  export type policynumbertransactionsSelectScalar = {
+    id?: boolean
+    refid?: boolean
+    hn?: boolean
+    vn?: boolean
+    policynumber?: boolean
+    rulenumber?: boolean
+    planname?: boolean
+    policynumbertype?: boolean
+    messageth?: boolean
+  }
+
+
+  export type $policynumbertransactionsPayload<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    name: "policynumbertransactions"
+    objects: {}
+    scalars: $Extensions.GetPayloadResult<{
+      id: number
+      refid: string | null
+      hn: string | null
+      vn: string | null
+      policynumber: string | null
+      rulenumber: string | null
+      planname: string | null
+      policynumbertype: string | null
+      messageth: string | null
+    }, ExtArgs["result"]["policynumbertransactions"]>
+    composites: {}
+  }
+
+  type policynumbertransactionsGetPayload<S extends boolean | null | undefined | policynumbertransactionsDefaultArgs> = $Result.GetResult<Prisma.$policynumbertransactionsPayload, S>
+
+  type policynumbertransactionsCountArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = 
+    Omit<policynumbertransactionsFindManyArgs, 'select' | 'include' | 'distinct'> & {
+      select?: PolicynumbertransactionsCountAggregateInputType | true
+    }
+
+  export interface policynumbertransactionsDelegate<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> {
+    [K: symbol]: { types: Prisma.TypeMap<ExtArgs>['model']['policynumbertransactions'], meta: { name: 'policynumbertransactions' } }
+    /**
+     * Find zero or one Policynumbertransactions that matches the filter.
+     * @param {policynumbertransactionsFindUniqueArgs} args - Arguments to find a Policynumbertransactions
+     * @example
+     * // Get one Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.findUnique({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUnique<T extends policynumbertransactionsFindUniqueArgs>(args: SelectSubset<T, policynumbertransactionsFindUniqueArgs<ExtArgs>>): Prisma__policynumbertransactionsClient<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "findUnique"> | null, null, ExtArgs>
+
+    /**
+     * Find one Policynumbertransactions that matches the filter or throw an error with `error.code='P2025'` 
+     * if no matches were found.
+     * @param {policynumbertransactionsFindUniqueOrThrowArgs} args - Arguments to find a Policynumbertransactions
+     * @example
+     * // Get one Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.findUniqueOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUniqueOrThrow<T extends policynumbertransactionsFindUniqueOrThrowArgs>(args: SelectSubset<T, policynumbertransactionsFindUniqueOrThrowArgs<ExtArgs>>): Prisma__policynumbertransactionsClient<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "findUniqueOrThrow">, never, ExtArgs>
+
+    /**
+     * Find the first Policynumbertransactions that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {policynumbertransactionsFindFirstArgs} args - Arguments to find a Policynumbertransactions
+     * @example
+     * // Get one Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.findFirst({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirst<T extends policynumbertransactionsFindFirstArgs>(args?: SelectSubset<T, policynumbertransactionsFindFirstArgs<ExtArgs>>): Prisma__policynumbertransactionsClient<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "findFirst"> | null, null, ExtArgs>
+
+    /**
+     * Find the first Policynumbertransactions that matches the filter or
+     * throw `PrismaKnownClientError` with `P2025` code if no matches were found.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {policynumbertransactionsFindFirstOrThrowArgs} args - Arguments to find a Policynumbertransactions
+     * @example
+     * // Get one Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.findFirstOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirstOrThrow<T extends policynumbertransactionsFindFirstOrThrowArgs>(args?: SelectSubset<T, policynumbertransactionsFindFirstOrThrowArgs<ExtArgs>>): Prisma__policynumbertransactionsClient<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "findFirstOrThrow">, never, ExtArgs>
+
+    /**
+     * Find zero or more Policynumbertransactions that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {policynumbertransactionsFindManyArgs} args - Arguments to filter and select certain fields only.
+     * @example
+     * // Get all Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.findMany()
+     * 
+     * // Get first 10 Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.findMany({ take: 10 })
+     * 
+     * // Only select the `id`
+     * const policynumbertransactionsWithIdOnly = await prisma.policynumbertransactions.findMany({ select: { id: true } })
+     * 
+     */
+    findMany<T extends policynumbertransactionsFindManyArgs>(args?: SelectSubset<T, policynumbertransactionsFindManyArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "findMany">>
+
+    /**
+     * Create a Policynumbertransactions.
+     * @param {policynumbertransactionsCreateArgs} args - Arguments to create a Policynumbertransactions.
+     * @example
+     * // Create one Policynumbertransactions
+     * const Policynumbertransactions = await prisma.policynumbertransactions.create({
+     *   data: {
+     *     // ... data to create a Policynumbertransactions
+     *   }
+     * })
+     * 
+     */
+    create<T extends policynumbertransactionsCreateArgs>(args: SelectSubset<T, policynumbertransactionsCreateArgs<ExtArgs>>): Prisma__policynumbertransactionsClient<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "create">, never, ExtArgs>
+
+    /**
+     * Create many Policynumbertransactions.
+     * @param {policynumbertransactionsCreateManyArgs} args - Arguments to create many Policynumbertransactions.
+     * @example
+     * // Create many Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.createMany({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     *     
+     */
+    createMany<T extends policynumbertransactionsCreateManyArgs>(args?: SelectSubset<T, policynumbertransactionsCreateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Create many Policynumbertransactions and returns the data saved in the database.
+     * @param {policynumbertransactionsCreateManyAndReturnArgs} args - Arguments to create many Policynumbertransactions.
+     * @example
+     * // Create many Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.createManyAndReturn({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * 
+     * // Create many Policynumbertransactions and only return the `id`
+     * const policynumbertransactionsWithIdOnly = await prisma.policynumbertransactions.createManyAndReturn({ 
+     *   select: { id: true },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * 
+     */
+    createManyAndReturn<T extends policynumbertransactionsCreateManyAndReturnArgs>(args?: SelectSubset<T, policynumbertransactionsCreateManyAndReturnArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "createManyAndReturn">>
+
+    /**
+     * Delete a Policynumbertransactions.
+     * @param {policynumbertransactionsDeleteArgs} args - Arguments to delete one Policynumbertransactions.
+     * @example
+     * // Delete one Policynumbertransactions
+     * const Policynumbertransactions = await prisma.policynumbertransactions.delete({
+     *   where: {
+     *     // ... filter to delete one Policynumbertransactions
+     *   }
+     * })
+     * 
+     */
+    delete<T extends policynumbertransactionsDeleteArgs>(args: SelectSubset<T, policynumbertransactionsDeleteArgs<ExtArgs>>): Prisma__policynumbertransactionsClient<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "delete">, never, ExtArgs>
+
+    /**
+     * Update one Policynumbertransactions.
+     * @param {policynumbertransactionsUpdateArgs} args - Arguments to update one Policynumbertransactions.
+     * @example
+     * // Update one Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.update({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    update<T extends policynumbertransactionsUpdateArgs>(args: SelectSubset<T, policynumbertransactionsUpdateArgs<ExtArgs>>): Prisma__policynumbertransactionsClient<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "update">, never, ExtArgs>
+
+    /**
+     * Delete zero or more Policynumbertransactions.
+     * @param {policynumbertransactionsDeleteManyArgs} args - Arguments to filter Policynumbertransactions to delete.
+     * @example
+     * // Delete a few Policynumbertransactions
+     * const { count } = await prisma.policynumbertransactions.deleteMany({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     * 
+     */
+    deleteMany<T extends policynumbertransactionsDeleteManyArgs>(args?: SelectSubset<T, policynumbertransactionsDeleteManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Update zero or more Policynumbertransactions.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {policynumbertransactionsUpdateManyArgs} args - Arguments to update one or more rows.
+     * @example
+     * // Update many Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.updateMany({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    updateMany<T extends policynumbertransactionsUpdateManyArgs>(args: SelectSubset<T, policynumbertransactionsUpdateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Create or update one Policynumbertransactions.
+     * @param {policynumbertransactionsUpsertArgs} args - Arguments to update or create a Policynumbertransactions.
+     * @example
+     * // Update or create a Policynumbertransactions
+     * const policynumbertransactions = await prisma.policynumbertransactions.upsert({
+     *   create: {
+     *     // ... data to create a Policynumbertransactions
+     *   },
+     *   update: {
+     *     // ... in case it already exists, update
+     *   },
+     *   where: {
+     *     // ... the filter for the Policynumbertransactions we want to update
+     *   }
+     * })
+     */
+    upsert<T extends policynumbertransactionsUpsertArgs>(args: SelectSubset<T, policynumbertransactionsUpsertArgs<ExtArgs>>): Prisma__policynumbertransactionsClient<$Result.GetResult<Prisma.$policynumbertransactionsPayload<ExtArgs>, T, "upsert">, never, ExtArgs>
+
+
+    /**
+     * Count the number of Policynumbertransactions.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {policynumbertransactionsCountArgs} args - Arguments to filter Policynumbertransactions to count.
+     * @example
+     * // Count the number of Policynumbertransactions
+     * const count = await prisma.policynumbertransactions.count({
+     *   where: {
+     *     // ... the filter for the Policynumbertransactions we want to count
+     *   }
+     * })
+    **/
+    count<T extends policynumbertransactionsCountArgs>(
+      args?: Subset<T, policynumbertransactionsCountArgs>,
+    ): Prisma.PrismaPromise<
+      T extends $Utils.Record<'select', any>
+        ? T['select'] extends true
+          ? number
+          : GetScalarType<T['select'], PolicynumbertransactionsCountAggregateOutputType>
+        : number
+    >
+
+    /**
+     * Allows you to perform aggregations operations on a Policynumbertransactions.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {PolicynumbertransactionsAggregateArgs} args - Select which aggregations you would like to apply and on what fields.
+     * @example
+     * // Ordered by age ascending
+     * // Where email contains prisma.io
+     * // Limited to the 10 users
+     * const aggregations = await prisma.user.aggregate({
+     *   _avg: {
+     *     age: true,
+     *   },
+     *   where: {
+     *     email: {
+     *       contains: "prisma.io",
+     *     },
+     *   },
+     *   orderBy: {
+     *     age: "asc",
+     *   },
+     *   take: 10,
+     * })
+    **/
+    aggregate<T extends PolicynumbertransactionsAggregateArgs>(args: Subset<T, PolicynumbertransactionsAggregateArgs>): Prisma.PrismaPromise<GetPolicynumbertransactionsAggregateType<T>>
+
+    /**
+     * Group by Policynumbertransactions.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {policynumbertransactionsGroupByArgs} args - Group by arguments.
+     * @example
+     * // Group by city, order by createdAt, get count
+     * const result = await prisma.user.groupBy({
+     *   by: ['city', 'createdAt'],
+     *   orderBy: {
+     *     createdAt: true
+     *   },
+     *   _count: {
+     *     _all: true
+     *   },
+     * })
+     * 
+    **/
+    groupBy<
+      T extends policynumbertransactionsGroupByArgs,
+      HasSelectOrTake extends Or<
+        Extends<'skip', Keys<T>>,
+        Extends<'take', Keys<T>>
+      >,
+      OrderByArg extends True extends HasSelectOrTake
+        ? { orderBy: policynumbertransactionsGroupByArgs['orderBy'] }
+        : { orderBy?: policynumbertransactionsGroupByArgs['orderBy'] },
+      OrderFields extends ExcludeUnderscoreKeys<Keys<MaybeTupleToUnion<T['orderBy']>>>,
+      ByFields extends MaybeTupleToUnion<T['by']>,
+      ByValid extends Has<ByFields, OrderFields>,
+      HavingFields extends GetHavingFields<T['having']>,
+      HavingValid extends Has<ByFields, HavingFields>,
+      ByEmpty extends T['by'] extends never[] ? True : False,
+      InputErrors extends ByEmpty extends True
+      ? `Error: "by" must not be empty.`
+      : HavingValid extends False
+      ? {
+          [P in HavingFields]: P extends ByFields
+            ? never
+            : P extends string
+            ? `Error: Field "${P}" used in "having" needs to be provided in "by".`
+            : [
+                Error,
+                'Field ',
+                P,
+                ` in "having" needs to be provided in "by"`,
+              ]
+        }[HavingFields]
+      : 'take' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "take", you also need to provide "orderBy"'
+      : 'skip' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "skip", you also need to provide "orderBy"'
+      : ByValid extends True
+      ? {}
+      : {
+          [P in OrderFields]: P extends ByFields
+            ? never
+            : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+        }[OrderFields]
+    >(args: SubsetIntersection<T, policynumbertransactionsGroupByArgs, OrderByArg> & InputErrors): {} extends InputErrors ? GetPolicynumbertransactionsGroupByPayload<T> : Prisma.PrismaPromise<InputErrors>
+  /**
+   * Fields of the policynumbertransactions model
+   */
+  readonly fields: policynumbertransactionsFieldRefs;
+  }
+
+  /**
+   * The delegate class that acts as a "Promise-like" for policynumbertransactions.
+   * Why is this prefixed with `Prisma__`?
+   * Because we want to prevent naming conflicts as mentioned in
+   * https://github.com/prisma/prisma-client-js/issues/707
+   */
+  export interface Prisma__policynumbertransactionsClient<T, Null = never, ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> extends Prisma.PrismaPromise<T> {
+    readonly [Symbol.toStringTag]: "PrismaPromise"
+    /**
+     * Attaches callbacks for the resolution and/or rejection of the Promise.
+     * @param onfulfilled The callback to execute when the Promise is resolved.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of which ever callback is executed.
+     */
+    then<TResult1 = T, TResult2 = never>(onfulfilled?: ((value: T) => TResult1 | PromiseLike<TResult1>) | undefined | null, onrejected?: ((reason: any) => TResult2 | PromiseLike<TResult2>) | undefined | null): $Utils.JsPromise<TResult1 | TResult2>
+    /**
+     * Attaches a callback for only the rejection of the Promise.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of the callback.
+     */
+    catch<TResult = never>(onrejected?: ((reason: any) => TResult | PromiseLike<TResult>) | undefined | null): $Utils.JsPromise<T | TResult>
+    /**
+     * Attaches a callback that is invoked when the Promise is settled (fulfilled or rejected). The
+     * resolved value cannot be modified from the callback.
+     * @param onfinally The callback to execute when the Promise is settled (fulfilled or rejected).
+     * @returns A Promise for the completion of the callback.
+     */
+    finally(onfinally?: (() => void) | undefined | null): $Utils.JsPromise<T>
+  }
+
+
+
+
+  /**
+   * Fields of the policynumbertransactions model
+   */ 
+  interface policynumbertransactionsFieldRefs {
+    readonly id: FieldRef<"policynumbertransactions", 'Int'>
+    readonly refid: FieldRef<"policynumbertransactions", 'String'>
+    readonly hn: FieldRef<"policynumbertransactions", 'String'>
+    readonly vn: FieldRef<"policynumbertransactions", 'String'>
+    readonly policynumber: FieldRef<"policynumbertransactions", 'String'>
+    readonly rulenumber: FieldRef<"policynumbertransactions", 'String'>
+    readonly planname: FieldRef<"policynumbertransactions", 'String'>
+    readonly policynumbertype: FieldRef<"policynumbertransactions", 'String'>
+    readonly messageth: FieldRef<"policynumbertransactions", 'String'>
+  }
+    
+
+  // Custom InputTypes
+  /**
+   * policynumbertransactions findUnique
+   */
+  export type policynumbertransactionsFindUniqueArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * Filter, which policynumbertransactions to fetch.
+     */
+    where: policynumbertransactionsWhereUniqueInput
+  }
+
+  /**
+   * policynumbertransactions findUniqueOrThrow
+   */
+  export type policynumbertransactionsFindUniqueOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * Filter, which policynumbertransactions to fetch.
+     */
+    where: policynumbertransactionsWhereUniqueInput
+  }
+
+  /**
+   * policynumbertransactions findFirst
+   */
+  export type policynumbertransactionsFindFirstArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * Filter, which policynumbertransactions to fetch.
+     */
+    where?: policynumbertransactionsWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of policynumbertransactions to fetch.
+     */
+    orderBy?: policynumbertransactionsOrderByWithRelationInput | policynumbertransactionsOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for policynumbertransactions.
+     */
+    cursor?: policynumbertransactionsWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` policynumbertransactions from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` policynumbertransactions.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of policynumbertransactions.
+     */
+    distinct?: PolicynumbertransactionsScalarFieldEnum | PolicynumbertransactionsScalarFieldEnum[]
+  }
+
+  /**
+   * policynumbertransactions findFirstOrThrow
+   */
+  export type policynumbertransactionsFindFirstOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * Filter, which policynumbertransactions to fetch.
+     */
+    where?: policynumbertransactionsWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of policynumbertransactions to fetch.
+     */
+    orderBy?: policynumbertransactionsOrderByWithRelationInput | policynumbertransactionsOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for policynumbertransactions.
+     */
+    cursor?: policynumbertransactionsWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` policynumbertransactions from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` policynumbertransactions.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of policynumbertransactions.
+     */
+    distinct?: PolicynumbertransactionsScalarFieldEnum | PolicynumbertransactionsScalarFieldEnum[]
+  }
+
+  /**
+   * policynumbertransactions findMany
+   */
+  export type policynumbertransactionsFindManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * Filter, which policynumbertransactions to fetch.
+     */
+    where?: policynumbertransactionsWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of policynumbertransactions to fetch.
+     */
+    orderBy?: policynumbertransactionsOrderByWithRelationInput | policynumbertransactionsOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for listing policynumbertransactions.
+     */
+    cursor?: policynumbertransactionsWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` policynumbertransactions from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` policynumbertransactions.
+     */
+    skip?: number
+    distinct?: PolicynumbertransactionsScalarFieldEnum | PolicynumbertransactionsScalarFieldEnum[]
+  }
+
+  /**
+   * policynumbertransactions create
+   */
+  export type policynumbertransactionsCreateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * The data needed to create a policynumbertransactions.
+     */
+    data?: XOR<policynumbertransactionsCreateInput, policynumbertransactionsUncheckedCreateInput>
+  }
+
+  /**
+   * policynumbertransactions createMany
+   */
+  export type policynumbertransactionsCreateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to create many policynumbertransactions.
+     */
+    data: policynumbertransactionsCreateManyInput | policynumbertransactionsCreateManyInput[]
+    skipDuplicates?: boolean
+  }
+
+  /**
+   * policynumbertransactions createManyAndReturn
+   */
+  export type policynumbertransactionsCreateManyAndReturnArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelectCreateManyAndReturn<ExtArgs> | null
+    /**
+     * The data used to create many policynumbertransactions.
+     */
+    data: policynumbertransactionsCreateManyInput | policynumbertransactionsCreateManyInput[]
+    skipDuplicates?: boolean
+  }
+
+  /**
+   * policynumbertransactions update
+   */
+  export type policynumbertransactionsUpdateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * The data needed to update a policynumbertransactions.
+     */
+    data: XOR<policynumbertransactionsUpdateInput, policynumbertransactionsUncheckedUpdateInput>
+    /**
+     * Choose, which policynumbertransactions to update.
+     */
+    where: policynumbertransactionsWhereUniqueInput
+  }
+
+  /**
+   * policynumbertransactions updateMany
+   */
+  export type policynumbertransactionsUpdateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to update policynumbertransactions.
+     */
+    data: XOR<policynumbertransactionsUpdateManyMutationInput, policynumbertransactionsUncheckedUpdateManyInput>
+    /**
+     * Filter which policynumbertransactions to update
+     */
+    where?: policynumbertransactionsWhereInput
+  }
+
+  /**
+   * policynumbertransactions upsert
+   */
+  export type policynumbertransactionsUpsertArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * The filter to search for the policynumbertransactions to update in case it exists.
+     */
+    where: policynumbertransactionsWhereUniqueInput
+    /**
+     * In case the policynumbertransactions found by the `where` argument doesn't exist, create a new policynumbertransactions with this data.
+     */
+    create: XOR<policynumbertransactionsCreateInput, policynumbertransactionsUncheckedCreateInput>
+    /**
+     * In case the policynumbertransactions was found with the provided `where` argument, update it with this data.
+     */
+    update: XOR<policynumbertransactionsUpdateInput, policynumbertransactionsUncheckedUpdateInput>
+  }
+
+  /**
+   * policynumbertransactions delete
+   */
+  export type policynumbertransactionsDeleteArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+    /**
+     * Filter which policynumbertransactions to delete.
+     */
+    where: policynumbertransactionsWhereUniqueInput
+  }
+
+  /**
+   * policynumbertransactions deleteMany
+   */
+  export type policynumbertransactionsDeleteManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which policynumbertransactions to delete
+     */
+    where?: policynumbertransactionsWhereInput
+  }
+
+  /**
+   * policynumbertransactions without action
+   */
+  export type policynumbertransactionsDefaultArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the policynumbertransactions
+     */
+    select?: policynumbertransactionsSelect<ExtArgs> | null
+  }
+
+
+  /**
+   * Model temp_request_billingsubmission
+   */
+
+  export type AggregateTemp_request_billingsubmission = {
+    _count: Temp_request_billingsubmissionCountAggregateOutputType | null
+    _avg: Temp_request_billingsubmissionAvgAggregateOutputType | null
+    _sum: Temp_request_billingsubmissionSumAggregateOutputType | null
+    _min: Temp_request_billingsubmissionMinAggregateOutputType | null
+    _max: Temp_request_billingsubmissionMaxAggregateOutputType | null
+  }
+
+  export type Temp_request_billingsubmissionAvgAggregateOutputType = {
+    id: number | null
+  }
+
+  export type Temp_request_billingsubmissionSumAggregateOutputType = {
+    id: number | null
+  }
+
+  export type Temp_request_billingsubmissionMinAggregateOutputType = {
+    id: number | null
+    claimnumber: string | null
+    transaction_no: string | null
+    business_type: string | null
+    ipdopd: string | null
+    hospitalname: string | null
+    username: string | null
+    billingsubmissiondate: string | null
+    invoicenum: string | null
+    invoicedate: string | null
+    batchnumber: string | null
+    approvedamt: string | null
+  }
+
+  export type Temp_request_billingsubmissionMaxAggregateOutputType = {
+    id: number | null
+    claimnumber: string | null
+    transaction_no: string | null
+    business_type: string | null
+    ipdopd: string | null
+    hospitalname: string | null
+    username: string | null
+    billingsubmissiondate: string | null
+    invoicenum: string | null
+    invoicedate: string | null
+    batchnumber: string | null
+    approvedamt: string | null
+  }
+
+  export type Temp_request_billingsubmissionCountAggregateOutputType = {
+    id: number
+    claimnumber: number
+    transaction_no: number
+    business_type: number
+    ipdopd: number
+    hospitalname: number
+    username: number
+    billingsubmissiondate: number
+    invoicenum: number
+    invoicedate: number
+    batchnumber: number
+    approvedamt: number
+    _all: number
+  }
+
+
+  export type Temp_request_billingsubmissionAvgAggregateInputType = {
+    id?: true
+  }
+
+  export type Temp_request_billingsubmissionSumAggregateInputType = {
+    id?: true
+  }
+
+  export type Temp_request_billingsubmissionMinAggregateInputType = {
+    id?: true
+    claimnumber?: true
+    transaction_no?: true
+    business_type?: true
+    ipdopd?: true
+    hospitalname?: true
+    username?: true
+    billingsubmissiondate?: true
+    invoicenum?: true
+    invoicedate?: true
+    batchnumber?: true
+    approvedamt?: true
+  }
+
+  export type Temp_request_billingsubmissionMaxAggregateInputType = {
+    id?: true
+    claimnumber?: true
+    transaction_no?: true
+    business_type?: true
+    ipdopd?: true
+    hospitalname?: true
+    username?: true
+    billingsubmissiondate?: true
+    invoicenum?: true
+    invoicedate?: true
+    batchnumber?: true
+    approvedamt?: true
+  }
+
+  export type Temp_request_billingsubmissionCountAggregateInputType = {
+    id?: true
+    claimnumber?: true
+    transaction_no?: true
+    business_type?: true
+    ipdopd?: true
+    hospitalname?: true
+    username?: true
+    billingsubmissiondate?: true
+    invoicenum?: true
+    invoicedate?: true
+    batchnumber?: true
+    approvedamt?: true
+    _all?: true
+  }
+
+  export type Temp_request_billingsubmissionAggregateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which temp_request_billingsubmission to aggregate.
+     */
+    where?: temp_request_billingsubmissionWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of temp_request_billingsubmissions to fetch.
+     */
+    orderBy?: temp_request_billingsubmissionOrderByWithRelationInput | temp_request_billingsubmissionOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the start position
+     */
+    cursor?: temp_request_billingsubmissionWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` temp_request_billingsubmissions from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` temp_request_billingsubmissions.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Count returned temp_request_billingsubmissions
+    **/
+    _count?: true | Temp_request_billingsubmissionCountAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to average
+    **/
+    _avg?: Temp_request_billingsubmissionAvgAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to sum
+    **/
+    _sum?: Temp_request_billingsubmissionSumAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the minimum value
+    **/
+    _min?: Temp_request_billingsubmissionMinAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the maximum value
+    **/
+    _max?: Temp_request_billingsubmissionMaxAggregateInputType
+  }
+
+  export type GetTemp_request_billingsubmissionAggregateType<T extends Temp_request_billingsubmissionAggregateArgs> = {
+        [P in keyof T & keyof AggregateTemp_request_billingsubmission]: P extends '_count' | 'count'
+      ? T[P] extends true
+        ? number
+        : GetScalarType<T[P], AggregateTemp_request_billingsubmission[P]>
+      : GetScalarType<T[P], AggregateTemp_request_billingsubmission[P]>
+  }
+
+
+
+
+  export type temp_request_billingsubmissionGroupByArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    where?: temp_request_billingsubmissionWhereInput
+    orderBy?: temp_request_billingsubmissionOrderByWithAggregationInput | temp_request_billingsubmissionOrderByWithAggregationInput[]
+    by: Temp_request_billingsubmissionScalarFieldEnum[] | Temp_request_billingsubmissionScalarFieldEnum
+    having?: temp_request_billingsubmissionScalarWhereWithAggregatesInput
+    take?: number
+    skip?: number
+    _count?: Temp_request_billingsubmissionCountAggregateInputType | true
+    _avg?: Temp_request_billingsubmissionAvgAggregateInputType
+    _sum?: Temp_request_billingsubmissionSumAggregateInputType
+    _min?: Temp_request_billingsubmissionMinAggregateInputType
+    _max?: Temp_request_billingsubmissionMaxAggregateInputType
+  }
+
+  export type Temp_request_billingsubmissionGroupByOutputType = {
+    id: number
+    claimnumber: string | null
+    transaction_no: string | null
+    business_type: string | null
+    ipdopd: string | null
+    hospitalname: string | null
+    username: string | null
+    billingsubmissiondate: string | null
+    invoicenum: string | null
+    invoicedate: string | null
+    batchnumber: string | null
+    approvedamt: string | null
+    _count: Temp_request_billingsubmissionCountAggregateOutputType | null
+    _avg: Temp_request_billingsubmissionAvgAggregateOutputType | null
+    _sum: Temp_request_billingsubmissionSumAggregateOutputType | null
+    _min: Temp_request_billingsubmissionMinAggregateOutputType | null
+    _max: Temp_request_billingsubmissionMaxAggregateOutputType | null
+  }
+
+  type GetTemp_request_billingsubmissionGroupByPayload<T extends temp_request_billingsubmissionGroupByArgs> = Prisma.PrismaPromise<
+    Array<
+      PickEnumerable<Temp_request_billingsubmissionGroupByOutputType, T['by']> &
+        {
+          [P in ((keyof T) & (keyof Temp_request_billingsubmissionGroupByOutputType))]: P extends '_count'
+            ? T[P] extends boolean
+              ? number
+              : GetScalarType<T[P], Temp_request_billingsubmissionGroupByOutputType[P]>
+            : GetScalarType<T[P], Temp_request_billingsubmissionGroupByOutputType[P]>
+        }
+      >
+    >
+
+
+  export type temp_request_billingsubmissionSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    claimnumber?: boolean
+    transaction_no?: boolean
+    business_type?: boolean
+    ipdopd?: boolean
+    hospitalname?: boolean
+    username?: boolean
+    billingsubmissiondate?: boolean
+    invoicenum?: boolean
+    invoicedate?: boolean
+    batchnumber?: boolean
+    approvedamt?: boolean
+  }, ExtArgs["result"]["temp_request_billingsubmission"]>
+
+  export type temp_request_billingsubmissionSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    claimnumber?: boolean
+    transaction_no?: boolean
+    business_type?: boolean
+    ipdopd?: boolean
+    hospitalname?: boolean
+    username?: boolean
+    billingsubmissiondate?: boolean
+    invoicenum?: boolean
+    invoicedate?: boolean
+    batchnumber?: boolean
+    approvedamt?: boolean
+  }, ExtArgs["result"]["temp_request_billingsubmission"]>
+
+  export type temp_request_billingsubmissionSelectScalar = {
+    id?: boolean
+    claimnumber?: boolean
+    transaction_no?: boolean
+    business_type?: boolean
+    ipdopd?: boolean
+    hospitalname?: boolean
+    username?: boolean
+    billingsubmissiondate?: boolean
+    invoicenum?: boolean
+    invoicedate?: boolean
+    batchnumber?: boolean
+    approvedamt?: boolean
+  }
+
+
+  export type $temp_request_billingsubmissionPayload<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    name: "temp_request_billingsubmission"
+    objects: {}
+    scalars: $Extensions.GetPayloadResult<{
+      id: number
+      claimnumber: string | null
+      transaction_no: string | null
+      business_type: string | null
+      ipdopd: string | null
+      hospitalname: string | null
+      username: string | null
+      billingsubmissiondate: string | null
+      invoicenum: string | null
+      invoicedate: string | null
+      batchnumber: string | null
+      approvedamt: string | null
+    }, ExtArgs["result"]["temp_request_billingsubmission"]>
+    composites: {}
+  }
+
+  type temp_request_billingsubmissionGetPayload<S extends boolean | null | undefined | temp_request_billingsubmissionDefaultArgs> = $Result.GetResult<Prisma.$temp_request_billingsubmissionPayload, S>
+
+  type temp_request_billingsubmissionCountArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = 
+    Omit<temp_request_billingsubmissionFindManyArgs, 'select' | 'include' | 'distinct'> & {
+      select?: Temp_request_billingsubmissionCountAggregateInputType | true
+    }
+
+  export interface temp_request_billingsubmissionDelegate<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> {
+    [K: symbol]: { types: Prisma.TypeMap<ExtArgs>['model']['temp_request_billingsubmission'], meta: { name: 'temp_request_billingsubmission' } }
+    /**
+     * Find zero or one Temp_request_billingsubmission that matches the filter.
+     * @param {temp_request_billingsubmissionFindUniqueArgs} args - Arguments to find a Temp_request_billingsubmission
+     * @example
+     * // Get one Temp_request_billingsubmission
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.findUnique({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUnique<T extends temp_request_billingsubmissionFindUniqueArgs>(args: SelectSubset<T, temp_request_billingsubmissionFindUniqueArgs<ExtArgs>>): Prisma__temp_request_billingsubmissionClient<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "findUnique"> | null, null, ExtArgs>
+
+    /**
+     * Find one Temp_request_billingsubmission that matches the filter or throw an error with `error.code='P2025'` 
+     * if no matches were found.
+     * @param {temp_request_billingsubmissionFindUniqueOrThrowArgs} args - Arguments to find a Temp_request_billingsubmission
+     * @example
+     * // Get one Temp_request_billingsubmission
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.findUniqueOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUniqueOrThrow<T extends temp_request_billingsubmissionFindUniqueOrThrowArgs>(args: SelectSubset<T, temp_request_billingsubmissionFindUniqueOrThrowArgs<ExtArgs>>): Prisma__temp_request_billingsubmissionClient<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "findUniqueOrThrow">, never, ExtArgs>
+
+    /**
+     * Find the first Temp_request_billingsubmission that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmissionFindFirstArgs} args - Arguments to find a Temp_request_billingsubmission
+     * @example
+     * // Get one Temp_request_billingsubmission
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.findFirst({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirst<T extends temp_request_billingsubmissionFindFirstArgs>(args?: SelectSubset<T, temp_request_billingsubmissionFindFirstArgs<ExtArgs>>): Prisma__temp_request_billingsubmissionClient<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "findFirst"> | null, null, ExtArgs>
+
+    /**
+     * Find the first Temp_request_billingsubmission that matches the filter or
+     * throw `PrismaKnownClientError` with `P2025` code if no matches were found.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmissionFindFirstOrThrowArgs} args - Arguments to find a Temp_request_billingsubmission
+     * @example
+     * // Get one Temp_request_billingsubmission
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.findFirstOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirstOrThrow<T extends temp_request_billingsubmissionFindFirstOrThrowArgs>(args?: SelectSubset<T, temp_request_billingsubmissionFindFirstOrThrowArgs<ExtArgs>>): Prisma__temp_request_billingsubmissionClient<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "findFirstOrThrow">, never, ExtArgs>
+
+    /**
+     * Find zero or more Temp_request_billingsubmissions that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmissionFindManyArgs} args - Arguments to filter and select certain fields only.
+     * @example
+     * // Get all Temp_request_billingsubmissions
+     * const temp_request_billingsubmissions = await prisma.temp_request_billingsubmission.findMany()
+     * 
+     * // Get first 10 Temp_request_billingsubmissions
+     * const temp_request_billingsubmissions = await prisma.temp_request_billingsubmission.findMany({ take: 10 })
+     * 
+     * // Only select the `id`
+     * const temp_request_billingsubmissionWithIdOnly = await prisma.temp_request_billingsubmission.findMany({ select: { id: true } })
+     * 
+     */
+    findMany<T extends temp_request_billingsubmissionFindManyArgs>(args?: SelectSubset<T, temp_request_billingsubmissionFindManyArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "findMany">>
+
+    /**
+     * Create a Temp_request_billingsubmission.
+     * @param {temp_request_billingsubmissionCreateArgs} args - Arguments to create a Temp_request_billingsubmission.
+     * @example
+     * // Create one Temp_request_billingsubmission
+     * const Temp_request_billingsubmission = await prisma.temp_request_billingsubmission.create({
+     *   data: {
+     *     // ... data to create a Temp_request_billingsubmission
+     *   }
+     * })
+     * 
+     */
+    create<T extends temp_request_billingsubmissionCreateArgs>(args: SelectSubset<T, temp_request_billingsubmissionCreateArgs<ExtArgs>>): Prisma__temp_request_billingsubmissionClient<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "create">, never, ExtArgs>
+
+    /**
+     * Create many Temp_request_billingsubmissions.
+     * @param {temp_request_billingsubmissionCreateManyArgs} args - Arguments to create many Temp_request_billingsubmissions.
+     * @example
+     * // Create many Temp_request_billingsubmissions
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.createMany({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     *     
+     */
+    createMany<T extends temp_request_billingsubmissionCreateManyArgs>(args?: SelectSubset<T, temp_request_billingsubmissionCreateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Create many Temp_request_billingsubmissions and returns the data saved in the database.
+     * @param {temp_request_billingsubmissionCreateManyAndReturnArgs} args - Arguments to create many Temp_request_billingsubmissions.
+     * @example
+     * // Create many Temp_request_billingsubmissions
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.createManyAndReturn({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * 
+     * // Create many Temp_request_billingsubmissions and only return the `id`
+     * const temp_request_billingsubmissionWithIdOnly = await prisma.temp_request_billingsubmission.createManyAndReturn({ 
+     *   select: { id: true },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * 
+     */
+    createManyAndReturn<T extends temp_request_billingsubmissionCreateManyAndReturnArgs>(args?: SelectSubset<T, temp_request_billingsubmissionCreateManyAndReturnArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "createManyAndReturn">>
+
+    /**
+     * Delete a Temp_request_billingsubmission.
+     * @param {temp_request_billingsubmissionDeleteArgs} args - Arguments to delete one Temp_request_billingsubmission.
+     * @example
+     * // Delete one Temp_request_billingsubmission
+     * const Temp_request_billingsubmission = await prisma.temp_request_billingsubmission.delete({
+     *   where: {
+     *     // ... filter to delete one Temp_request_billingsubmission
+     *   }
+     * })
+     * 
+     */
+    delete<T extends temp_request_billingsubmissionDeleteArgs>(args: SelectSubset<T, temp_request_billingsubmissionDeleteArgs<ExtArgs>>): Prisma__temp_request_billingsubmissionClient<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "delete">, never, ExtArgs>
+
+    /**
+     * Update one Temp_request_billingsubmission.
+     * @param {temp_request_billingsubmissionUpdateArgs} args - Arguments to update one Temp_request_billingsubmission.
+     * @example
+     * // Update one Temp_request_billingsubmission
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.update({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    update<T extends temp_request_billingsubmissionUpdateArgs>(args: SelectSubset<T, temp_request_billingsubmissionUpdateArgs<ExtArgs>>): Prisma__temp_request_billingsubmissionClient<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "update">, never, ExtArgs>
+
+    /**
+     * Delete zero or more Temp_request_billingsubmissions.
+     * @param {temp_request_billingsubmissionDeleteManyArgs} args - Arguments to filter Temp_request_billingsubmissions to delete.
+     * @example
+     * // Delete a few Temp_request_billingsubmissions
+     * const { count } = await prisma.temp_request_billingsubmission.deleteMany({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     * 
+     */
+    deleteMany<T extends temp_request_billingsubmissionDeleteManyArgs>(args?: SelectSubset<T, temp_request_billingsubmissionDeleteManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Update zero or more Temp_request_billingsubmissions.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmissionUpdateManyArgs} args - Arguments to update one or more rows.
+     * @example
+     * // Update many Temp_request_billingsubmissions
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.updateMany({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    updateMany<T extends temp_request_billingsubmissionUpdateManyArgs>(args: SelectSubset<T, temp_request_billingsubmissionUpdateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Create or update one Temp_request_billingsubmission.
+     * @param {temp_request_billingsubmissionUpsertArgs} args - Arguments to update or create a Temp_request_billingsubmission.
+     * @example
+     * // Update or create a Temp_request_billingsubmission
+     * const temp_request_billingsubmission = await prisma.temp_request_billingsubmission.upsert({
+     *   create: {
+     *     // ... data to create a Temp_request_billingsubmission
+     *   },
+     *   update: {
+     *     // ... in case it already exists, update
+     *   },
+     *   where: {
+     *     // ... the filter for the Temp_request_billingsubmission we want to update
+     *   }
+     * })
+     */
+    upsert<T extends temp_request_billingsubmissionUpsertArgs>(args: SelectSubset<T, temp_request_billingsubmissionUpsertArgs<ExtArgs>>): Prisma__temp_request_billingsubmissionClient<$Result.GetResult<Prisma.$temp_request_billingsubmissionPayload<ExtArgs>, T, "upsert">, never, ExtArgs>
+
+
+    /**
+     * Count the number of Temp_request_billingsubmissions.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmissionCountArgs} args - Arguments to filter Temp_request_billingsubmissions to count.
+     * @example
+     * // Count the number of Temp_request_billingsubmissions
+     * const count = await prisma.temp_request_billingsubmission.count({
+     *   where: {
+     *     // ... the filter for the Temp_request_billingsubmissions we want to count
+     *   }
+     * })
+    **/
+    count<T extends temp_request_billingsubmissionCountArgs>(
+      args?: Subset<T, temp_request_billingsubmissionCountArgs>,
+    ): Prisma.PrismaPromise<
+      T extends $Utils.Record<'select', any>
+        ? T['select'] extends true
+          ? number
+          : GetScalarType<T['select'], Temp_request_billingsubmissionCountAggregateOutputType>
+        : number
+    >
+
+    /**
+     * Allows you to perform aggregations operations on a Temp_request_billingsubmission.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {Temp_request_billingsubmissionAggregateArgs} args - Select which aggregations you would like to apply and on what fields.
+     * @example
+     * // Ordered by age ascending
+     * // Where email contains prisma.io
+     * // Limited to the 10 users
+     * const aggregations = await prisma.user.aggregate({
+     *   _avg: {
+     *     age: true,
+     *   },
+     *   where: {
+     *     email: {
+     *       contains: "prisma.io",
+     *     },
+     *   },
+     *   orderBy: {
+     *     age: "asc",
+     *   },
+     *   take: 10,
+     * })
+    **/
+    aggregate<T extends Temp_request_billingsubmissionAggregateArgs>(args: Subset<T, Temp_request_billingsubmissionAggregateArgs>): Prisma.PrismaPromise<GetTemp_request_billingsubmissionAggregateType<T>>
+
+    /**
+     * Group by Temp_request_billingsubmission.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmissionGroupByArgs} args - Group by arguments.
+     * @example
+     * // Group by city, order by createdAt, get count
+     * const result = await prisma.user.groupBy({
+     *   by: ['city', 'createdAt'],
+     *   orderBy: {
+     *     createdAt: true
+     *   },
+     *   _count: {
+     *     _all: true
+     *   },
+     * })
+     * 
+    **/
+    groupBy<
+      T extends temp_request_billingsubmissionGroupByArgs,
+      HasSelectOrTake extends Or<
+        Extends<'skip', Keys<T>>,
+        Extends<'take', Keys<T>>
+      >,
+      OrderByArg extends True extends HasSelectOrTake
+        ? { orderBy: temp_request_billingsubmissionGroupByArgs['orderBy'] }
+        : { orderBy?: temp_request_billingsubmissionGroupByArgs['orderBy'] },
+      OrderFields extends ExcludeUnderscoreKeys<Keys<MaybeTupleToUnion<T['orderBy']>>>,
+      ByFields extends MaybeTupleToUnion<T['by']>,
+      ByValid extends Has<ByFields, OrderFields>,
+      HavingFields extends GetHavingFields<T['having']>,
+      HavingValid extends Has<ByFields, HavingFields>,
+      ByEmpty extends T['by'] extends never[] ? True : False,
+      InputErrors extends ByEmpty extends True
+      ? `Error: "by" must not be empty.`
+      : HavingValid extends False
+      ? {
+          [P in HavingFields]: P extends ByFields
+            ? never
+            : P extends string
+            ? `Error: Field "${P}" used in "having" needs to be provided in "by".`
+            : [
+                Error,
+                'Field ',
+                P,
+                ` in "having" needs to be provided in "by"`,
+              ]
+        }[HavingFields]
+      : 'take' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "take", you also need to provide "orderBy"'
+      : 'skip' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "skip", you also need to provide "orderBy"'
+      : ByValid extends True
+      ? {}
+      : {
+          [P in OrderFields]: P extends ByFields
+            ? never
+            : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+        }[OrderFields]
+    >(args: SubsetIntersection<T, temp_request_billingsubmissionGroupByArgs, OrderByArg> & InputErrors): {} extends InputErrors ? GetTemp_request_billingsubmissionGroupByPayload<T> : Prisma.PrismaPromise<InputErrors>
+  /**
+   * Fields of the temp_request_billingsubmission model
+   */
+  readonly fields: temp_request_billingsubmissionFieldRefs;
+  }
+
+  /**
+   * The delegate class that acts as a "Promise-like" for temp_request_billingsubmission.
+   * Why is this prefixed with `Prisma__`?
+   * Because we want to prevent naming conflicts as mentioned in
+   * https://github.com/prisma/prisma-client-js/issues/707
+   */
+  export interface Prisma__temp_request_billingsubmissionClient<T, Null = never, ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> extends Prisma.PrismaPromise<T> {
+    readonly [Symbol.toStringTag]: "PrismaPromise"
+    /**
+     * Attaches callbacks for the resolution and/or rejection of the Promise.
+     * @param onfulfilled The callback to execute when the Promise is resolved.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of which ever callback is executed.
+     */
+    then<TResult1 = T, TResult2 = never>(onfulfilled?: ((value: T) => TResult1 | PromiseLike<TResult1>) | undefined | null, onrejected?: ((reason: any) => TResult2 | PromiseLike<TResult2>) | undefined | null): $Utils.JsPromise<TResult1 | TResult2>
+    /**
+     * Attaches a callback for only the rejection of the Promise.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of the callback.
+     */
+    catch<TResult = never>(onrejected?: ((reason: any) => TResult | PromiseLike<TResult>) | undefined | null): $Utils.JsPromise<T | TResult>
+    /**
+     * Attaches a callback that is invoked when the Promise is settled (fulfilled or rejected). The
+     * resolved value cannot be modified from the callback.
+     * @param onfinally The callback to execute when the Promise is settled (fulfilled or rejected).
+     * @returns A Promise for the completion of the callback.
+     */
+    finally(onfinally?: (() => void) | undefined | null): $Utils.JsPromise<T>
+  }
+
+
+
+
+  /**
+   * Fields of the temp_request_billingsubmission model
+   */ 
+  interface temp_request_billingsubmissionFieldRefs {
+    readonly id: FieldRef<"temp_request_billingsubmission", 'Int'>
+    readonly claimnumber: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly transaction_no: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly business_type: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly ipdopd: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly hospitalname: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly username: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly billingsubmissiondate: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly invoicenum: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly invoicedate: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly batchnumber: FieldRef<"temp_request_billingsubmission", 'String'>
+    readonly approvedamt: FieldRef<"temp_request_billingsubmission", 'String'>
+  }
+    
+
+  // Custom InputTypes
+  /**
+   * temp_request_billingsubmission findUnique
+   */
+  export type temp_request_billingsubmissionFindUniqueArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission to fetch.
+     */
+    where: temp_request_billingsubmissionWhereUniqueInput
+  }
+
+  /**
+   * temp_request_billingsubmission findUniqueOrThrow
+   */
+  export type temp_request_billingsubmissionFindUniqueOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission to fetch.
+     */
+    where: temp_request_billingsubmissionWhereUniqueInput
+  }
+
+  /**
+   * temp_request_billingsubmission findFirst
+   */
+  export type temp_request_billingsubmissionFindFirstArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission to fetch.
+     */
+    where?: temp_request_billingsubmissionWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of temp_request_billingsubmissions to fetch.
+     */
+    orderBy?: temp_request_billingsubmissionOrderByWithRelationInput | temp_request_billingsubmissionOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for temp_request_billingsubmissions.
+     */
+    cursor?: temp_request_billingsubmissionWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` temp_request_billingsubmissions from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` temp_request_billingsubmissions.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of temp_request_billingsubmissions.
+     */
+    distinct?: Temp_request_billingsubmissionScalarFieldEnum | Temp_request_billingsubmissionScalarFieldEnum[]
+  }
+
+  /**
+   * temp_request_billingsubmission findFirstOrThrow
+   */
+  export type temp_request_billingsubmissionFindFirstOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission to fetch.
+     */
+    where?: temp_request_billingsubmissionWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of temp_request_billingsubmissions to fetch.
+     */
+    orderBy?: temp_request_billingsubmissionOrderByWithRelationInput | temp_request_billingsubmissionOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for temp_request_billingsubmissions.
+     */
+    cursor?: temp_request_billingsubmissionWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` temp_request_billingsubmissions from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` temp_request_billingsubmissions.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of temp_request_billingsubmissions.
+     */
+    distinct?: Temp_request_billingsubmissionScalarFieldEnum | Temp_request_billingsubmissionScalarFieldEnum[]
+  }
+
+  /**
+   * temp_request_billingsubmission findMany
+   */
+  export type temp_request_billingsubmissionFindManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmissions to fetch.
+     */
+    where?: temp_request_billingsubmissionWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of temp_request_billingsubmissions to fetch.
+     */
+    orderBy?: temp_request_billingsubmissionOrderByWithRelationInput | temp_request_billingsubmissionOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for listing temp_request_billingsubmissions.
+     */
+    cursor?: temp_request_billingsubmissionWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` temp_request_billingsubmissions from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` temp_request_billingsubmissions.
+     */
+    skip?: number
+    distinct?: Temp_request_billingsubmissionScalarFieldEnum | Temp_request_billingsubmissionScalarFieldEnum[]
+  }
+
+  /**
+   * temp_request_billingsubmission create
+   */
+  export type temp_request_billingsubmissionCreateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * The data needed to create a temp_request_billingsubmission.
+     */
+    data?: XOR<temp_request_billingsubmissionCreateInput, temp_request_billingsubmissionUncheckedCreateInput>
+  }
+
+  /**
+   * temp_request_billingsubmission createMany
+   */
+  export type temp_request_billingsubmissionCreateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to create many temp_request_billingsubmissions.
+     */
+    data: temp_request_billingsubmissionCreateManyInput | temp_request_billingsubmissionCreateManyInput[]
+    skipDuplicates?: boolean
+  }
+
+  /**
+   * temp_request_billingsubmission createManyAndReturn
+   */
+  export type temp_request_billingsubmissionCreateManyAndReturnArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelectCreateManyAndReturn<ExtArgs> | null
+    /**
+     * The data used to create many temp_request_billingsubmissions.
+     */
+    data: temp_request_billingsubmissionCreateManyInput | temp_request_billingsubmissionCreateManyInput[]
+    skipDuplicates?: boolean
+  }
+
+  /**
+   * temp_request_billingsubmission update
+   */
+  export type temp_request_billingsubmissionUpdateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * The data needed to update a temp_request_billingsubmission.
+     */
+    data: XOR<temp_request_billingsubmissionUpdateInput, temp_request_billingsubmissionUncheckedUpdateInput>
+    /**
+     * Choose, which temp_request_billingsubmission to update.
+     */
+    where: temp_request_billingsubmissionWhereUniqueInput
+  }
+
+  /**
+   * temp_request_billingsubmission updateMany
+   */
+  export type temp_request_billingsubmissionUpdateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to update temp_request_billingsubmissions.
+     */
+    data: XOR<temp_request_billingsubmissionUpdateManyMutationInput, temp_request_billingsubmissionUncheckedUpdateManyInput>
+    /**
+     * Filter which temp_request_billingsubmissions to update
+     */
+    where?: temp_request_billingsubmissionWhereInput
+  }
+
+  /**
+   * temp_request_billingsubmission upsert
+   */
+  export type temp_request_billingsubmissionUpsertArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * The filter to search for the temp_request_billingsubmission to update in case it exists.
+     */
+    where: temp_request_billingsubmissionWhereUniqueInput
+    /**
+     * In case the temp_request_billingsubmission found by the `where` argument doesn't exist, create a new temp_request_billingsubmission with this data.
+     */
+    create: XOR<temp_request_billingsubmissionCreateInput, temp_request_billingsubmissionUncheckedCreateInput>
+    /**
+     * In case the temp_request_billingsubmission was found with the provided `where` argument, update it with this data.
+     */
+    update: XOR<temp_request_billingsubmissionUpdateInput, temp_request_billingsubmissionUncheckedUpdateInput>
+  }
+
+  /**
+   * temp_request_billingsubmission delete
+   */
+  export type temp_request_billingsubmissionDeleteArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+    /**
+     * Filter which temp_request_billingsubmission to delete.
+     */
+    where: temp_request_billingsubmissionWhereUniqueInput
+  }
+
+  /**
+   * temp_request_billingsubmission deleteMany
+   */
+  export type temp_request_billingsubmissionDeleteManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which temp_request_billingsubmissions to delete
+     */
+    where?: temp_request_billingsubmissionWhereInput
+  }
+
+  /**
+   * temp_request_billingsubmission without action
+   */
+  export type temp_request_billingsubmissionDefaultArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission
+     */
+    select?: temp_request_billingsubmissionSelect<ExtArgs> | null
+  }
+
+
+  /**
+   * Model temp_request_billingsubmission_process
+   */
+
+  export type AggregateTemp_request_billingsubmission_process = {
+    _count: Temp_request_billingsubmission_processCountAggregateOutputType | null
+    _avg: Temp_request_billingsubmission_processAvgAggregateOutputType | null
+    _sum: Temp_request_billingsubmission_processSumAggregateOutputType | null
+    _min: Temp_request_billingsubmission_processMinAggregateOutputType | null
+    _max: Temp_request_billingsubmission_processMaxAggregateOutputType | null
+  }
+
+  export type Temp_request_billingsubmission_processAvgAggregateOutputType = {
+    id: number | null
+    totalfile: number | null
+  }
+
+  export type Temp_request_billingsubmission_processSumAggregateOutputType = {
+    id: number | null
+    totalfile: number | null
+  }
+
+  export type Temp_request_billingsubmission_processMinAggregateOutputType = {
+    id: number | null
+    claimnumber: string | null
+    transaction_no: string | null
+    business_type: string | null
+    ipdopd: string | null
+    billingsubmissiondate: string | null
+    invoicedate: string | null
+    batchnumber: string | null
+    approvedamt: string | null
+    hn: string | null
+    vn: string | null
+    refid: string | null
+    filepath: string | null
+    uploadstatus: string | null
+    totalfile: number | null
+  }
+
+  export type Temp_request_billingsubmission_processMaxAggregateOutputType = {
+    id: number | null
+    claimnumber: string | null
+    transaction_no: string | null
+    business_type: string | null
+    ipdopd: string | null
+    billingsubmissiondate: string | null
+    invoicedate: string | null
+    batchnumber: string | null
+    approvedamt: string | null
+    hn: string | null
+    vn: string | null
+    refid: string | null
+    filepath: string | null
+    uploadstatus: string | null
+    totalfile: number | null
+  }
+
+  export type Temp_request_billingsubmission_processCountAggregateOutputType = {
+    id: number
+    claimnumber: number
+    transaction_no: number
+    business_type: number
+    ipdopd: number
+    billingsubmissiondate: number
+    invoicedate: number
+    batchnumber: number
+    approvedamt: number
+    hn: number
+    vn: number
+    refid: number
+    filepath: number
+    uploadstatus: number
+    totalfile: number
+    _all: number
+  }
+
+
+  export type Temp_request_billingsubmission_processAvgAggregateInputType = {
+    id?: true
+    totalfile?: true
+  }
+
+  export type Temp_request_billingsubmission_processSumAggregateInputType = {
+    id?: true
+    totalfile?: true
+  }
+
+  export type Temp_request_billingsubmission_processMinAggregateInputType = {
+    id?: true
+    claimnumber?: true
+    transaction_no?: true
+    business_type?: true
+    ipdopd?: true
+    billingsubmissiondate?: true
+    invoicedate?: true
+    batchnumber?: true
+    approvedamt?: true
+    hn?: true
+    vn?: true
+    refid?: true
+    filepath?: true
+    uploadstatus?: true
+    totalfile?: true
+  }
+
+  export type Temp_request_billingsubmission_processMaxAggregateInputType = {
+    id?: true
+    claimnumber?: true
+    transaction_no?: true
+    business_type?: true
+    ipdopd?: true
+    billingsubmissiondate?: true
+    invoicedate?: true
+    batchnumber?: true
+    approvedamt?: true
+    hn?: true
+    vn?: true
+    refid?: true
+    filepath?: true
+    uploadstatus?: true
+    totalfile?: true
+  }
+
+  export type Temp_request_billingsubmission_processCountAggregateInputType = {
+    id?: true
+    claimnumber?: true
+    transaction_no?: true
+    business_type?: true
+    ipdopd?: true
+    billingsubmissiondate?: true
+    invoicedate?: true
+    batchnumber?: true
+    approvedamt?: true
+    hn?: true
+    vn?: true
+    refid?: true
+    filepath?: true
+    uploadstatus?: true
+    totalfile?: true
+    _all?: true
+  }
+
+  export type Temp_request_billingsubmission_processAggregateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which temp_request_billingsubmission_process to aggregate.
+     */
+    where?: temp_request_billingsubmission_processWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of temp_request_billingsubmission_processes to fetch.
+     */
+    orderBy?: temp_request_billingsubmission_processOrderByWithRelationInput | temp_request_billingsubmission_processOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the start position
+     */
+    cursor?: temp_request_billingsubmission_processWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` temp_request_billingsubmission_processes from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` temp_request_billingsubmission_processes.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Count returned temp_request_billingsubmission_processes
+    **/
+    _count?: true | Temp_request_billingsubmission_processCountAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to average
+    **/
+    _avg?: Temp_request_billingsubmission_processAvgAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to sum
+    **/
+    _sum?: Temp_request_billingsubmission_processSumAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the minimum value
+    **/
+    _min?: Temp_request_billingsubmission_processMinAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the maximum value
+    **/
+    _max?: Temp_request_billingsubmission_processMaxAggregateInputType
+  }
+
+  export type GetTemp_request_billingsubmission_processAggregateType<T extends Temp_request_billingsubmission_processAggregateArgs> = {
+        [P in keyof T & keyof AggregateTemp_request_billingsubmission_process]: P extends '_count' | 'count'
+      ? T[P] extends true
+        ? number
+        : GetScalarType<T[P], AggregateTemp_request_billingsubmission_process[P]>
+      : GetScalarType<T[P], AggregateTemp_request_billingsubmission_process[P]>
+  }
+
+
+
+
+  export type temp_request_billingsubmission_processGroupByArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    where?: temp_request_billingsubmission_processWhereInput
+    orderBy?: temp_request_billingsubmission_processOrderByWithAggregationInput | temp_request_billingsubmission_processOrderByWithAggregationInput[]
+    by: Temp_request_billingsubmission_processScalarFieldEnum[] | Temp_request_billingsubmission_processScalarFieldEnum
+    having?: temp_request_billingsubmission_processScalarWhereWithAggregatesInput
+    take?: number
+    skip?: number
+    _count?: Temp_request_billingsubmission_processCountAggregateInputType | true
+    _avg?: Temp_request_billingsubmission_processAvgAggregateInputType
+    _sum?: Temp_request_billingsubmission_processSumAggregateInputType
+    _min?: Temp_request_billingsubmission_processMinAggregateInputType
+    _max?: Temp_request_billingsubmission_processMaxAggregateInputType
+  }
+
+  export type Temp_request_billingsubmission_processGroupByOutputType = {
+    id: number
+    claimnumber: string | null
+    transaction_no: string | null
+    business_type: string | null
+    ipdopd: string | null
+    billingsubmissiondate: string | null
+    invoicedate: string | null
+    batchnumber: string | null
+    approvedamt: string | null
+    hn: string | null
+    vn: string | null
+    refid: string | null
+    filepath: string
+    uploadstatus: string | null
+    totalfile: number | null
+    _count: Temp_request_billingsubmission_processCountAggregateOutputType | null
+    _avg: Temp_request_billingsubmission_processAvgAggregateOutputType | null
+    _sum: Temp_request_billingsubmission_processSumAggregateOutputType | null
+    _min: Temp_request_billingsubmission_processMinAggregateOutputType | null
+    _max: Temp_request_billingsubmission_processMaxAggregateOutputType | null
+  }
+
+  type GetTemp_request_billingsubmission_processGroupByPayload<T extends temp_request_billingsubmission_processGroupByArgs> = Prisma.PrismaPromise<
+    Array<
+      PickEnumerable<Temp_request_billingsubmission_processGroupByOutputType, T['by']> &
+        {
+          [P in ((keyof T) & (keyof Temp_request_billingsubmission_processGroupByOutputType))]: P extends '_count'
+            ? T[P] extends boolean
+              ? number
+              : GetScalarType<T[P], Temp_request_billingsubmission_processGroupByOutputType[P]>
+            : GetScalarType<T[P], Temp_request_billingsubmission_processGroupByOutputType[P]>
+        }
+      >
+    >
+
+
+  export type temp_request_billingsubmission_processSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    claimnumber?: boolean
+    transaction_no?: boolean
+    business_type?: boolean
+    ipdopd?: boolean
+    billingsubmissiondate?: boolean
+    invoicedate?: boolean
+    batchnumber?: boolean
+    approvedamt?: boolean
+    hn?: boolean
+    vn?: boolean
+    refid?: boolean
+    filepath?: boolean
+    uploadstatus?: boolean
+    totalfile?: boolean
+  }, ExtArgs["result"]["temp_request_billingsubmission_process"]>
+
+  export type temp_request_billingsubmission_processSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    claimnumber?: boolean
+    transaction_no?: boolean
+    business_type?: boolean
+    ipdopd?: boolean
+    billingsubmissiondate?: boolean
+    invoicedate?: boolean
+    batchnumber?: boolean
+    approvedamt?: boolean
+    hn?: boolean
+    vn?: boolean
+    refid?: boolean
+    filepath?: boolean
+    uploadstatus?: boolean
+    totalfile?: boolean
+  }, ExtArgs["result"]["temp_request_billingsubmission_process"]>
+
+  export type temp_request_billingsubmission_processSelectScalar = {
+    id?: boolean
+    claimnumber?: boolean
+    transaction_no?: boolean
+    business_type?: boolean
+    ipdopd?: boolean
+    billingsubmissiondate?: boolean
+    invoicedate?: boolean
+    batchnumber?: boolean
+    approvedamt?: boolean
+    hn?: boolean
+    vn?: boolean
+    refid?: boolean
+    filepath?: boolean
+    uploadstatus?: boolean
+    totalfile?: boolean
+  }
+
+
+  export type $temp_request_billingsubmission_processPayload<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    name: "temp_request_billingsubmission_process"
+    objects: {}
+    scalars: $Extensions.GetPayloadResult<{
+      id: number
+      claimnumber: string | null
+      transaction_no: string | null
+      business_type: string | null
+      ipdopd: string | null
+      billingsubmissiondate: string | null
+      invoicedate: string | null
+      batchnumber: string | null
+      approvedamt: string | null
+      hn: string | null
+      vn: string | null
+      refid: string | null
+      filepath: string
+      uploadstatus: string | null
+      totalfile: number | null
+    }, ExtArgs["result"]["temp_request_billingsubmission_process"]>
+    composites: {}
+  }
+
+  type temp_request_billingsubmission_processGetPayload<S extends boolean | null | undefined | temp_request_billingsubmission_processDefaultArgs> = $Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload, S>
+
+  type temp_request_billingsubmission_processCountArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = 
+    Omit<temp_request_billingsubmission_processFindManyArgs, 'select' | 'include' | 'distinct'> & {
+      select?: Temp_request_billingsubmission_processCountAggregateInputType | true
+    }
+
+  export interface temp_request_billingsubmission_processDelegate<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> {
+    [K: symbol]: { types: Prisma.TypeMap<ExtArgs>['model']['temp_request_billingsubmission_process'], meta: { name: 'temp_request_billingsubmission_process' } }
+    /**
+     * Find zero or one Temp_request_billingsubmission_process that matches the filter.
+     * @param {temp_request_billingsubmission_processFindUniqueArgs} args - Arguments to find a Temp_request_billingsubmission_process
+     * @example
+     * // Get one Temp_request_billingsubmission_process
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.findUnique({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUnique<T extends temp_request_billingsubmission_processFindUniqueArgs>(args: SelectSubset<T, temp_request_billingsubmission_processFindUniqueArgs<ExtArgs>>): Prisma__temp_request_billingsubmission_processClient<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "findUnique"> | null, null, ExtArgs>
+
+    /**
+     * Find one Temp_request_billingsubmission_process that matches the filter or throw an error with `error.code='P2025'` 
+     * if no matches were found.
+     * @param {temp_request_billingsubmission_processFindUniqueOrThrowArgs} args - Arguments to find a Temp_request_billingsubmission_process
+     * @example
+     * // Get one Temp_request_billingsubmission_process
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.findUniqueOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUniqueOrThrow<T extends temp_request_billingsubmission_processFindUniqueOrThrowArgs>(args: SelectSubset<T, temp_request_billingsubmission_processFindUniqueOrThrowArgs<ExtArgs>>): Prisma__temp_request_billingsubmission_processClient<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "findUniqueOrThrow">, never, ExtArgs>
+
+    /**
+     * Find the first Temp_request_billingsubmission_process that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmission_processFindFirstArgs} args - Arguments to find a Temp_request_billingsubmission_process
+     * @example
+     * // Get one Temp_request_billingsubmission_process
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.findFirst({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirst<T extends temp_request_billingsubmission_processFindFirstArgs>(args?: SelectSubset<T, temp_request_billingsubmission_processFindFirstArgs<ExtArgs>>): Prisma__temp_request_billingsubmission_processClient<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "findFirst"> | null, null, ExtArgs>
+
+    /**
+     * Find the first Temp_request_billingsubmission_process that matches the filter or
+     * throw `PrismaKnownClientError` with `P2025` code if no matches were found.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmission_processFindFirstOrThrowArgs} args - Arguments to find a Temp_request_billingsubmission_process
+     * @example
+     * // Get one Temp_request_billingsubmission_process
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.findFirstOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirstOrThrow<T extends temp_request_billingsubmission_processFindFirstOrThrowArgs>(args?: SelectSubset<T, temp_request_billingsubmission_processFindFirstOrThrowArgs<ExtArgs>>): Prisma__temp_request_billingsubmission_processClient<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "findFirstOrThrow">, never, ExtArgs>
+
+    /**
+     * Find zero or more Temp_request_billingsubmission_processes that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmission_processFindManyArgs} args - Arguments to filter and select certain fields only.
+     * @example
+     * // Get all Temp_request_billingsubmission_processes
+     * const temp_request_billingsubmission_processes = await prisma.temp_request_billingsubmission_process.findMany()
+     * 
+     * // Get first 10 Temp_request_billingsubmission_processes
+     * const temp_request_billingsubmission_processes = await prisma.temp_request_billingsubmission_process.findMany({ take: 10 })
+     * 
+     * // Only select the `id`
+     * const temp_request_billingsubmission_processWithIdOnly = await prisma.temp_request_billingsubmission_process.findMany({ select: { id: true } })
+     * 
+     */
+    findMany<T extends temp_request_billingsubmission_processFindManyArgs>(args?: SelectSubset<T, temp_request_billingsubmission_processFindManyArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "findMany">>
+
+    /**
+     * Create a Temp_request_billingsubmission_process.
+     * @param {temp_request_billingsubmission_processCreateArgs} args - Arguments to create a Temp_request_billingsubmission_process.
+     * @example
+     * // Create one Temp_request_billingsubmission_process
+     * const Temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.create({
+     *   data: {
+     *     // ... data to create a Temp_request_billingsubmission_process
+     *   }
+     * })
+     * 
+     */
+    create<T extends temp_request_billingsubmission_processCreateArgs>(args: SelectSubset<T, temp_request_billingsubmission_processCreateArgs<ExtArgs>>): Prisma__temp_request_billingsubmission_processClient<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "create">, never, ExtArgs>
+
+    /**
+     * Create many Temp_request_billingsubmission_processes.
+     * @param {temp_request_billingsubmission_processCreateManyArgs} args - Arguments to create many Temp_request_billingsubmission_processes.
+     * @example
+     * // Create many Temp_request_billingsubmission_processes
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.createMany({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     *     
+     */
+    createMany<T extends temp_request_billingsubmission_processCreateManyArgs>(args?: SelectSubset<T, temp_request_billingsubmission_processCreateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Create many Temp_request_billingsubmission_processes and returns the data saved in the database.
+     * @param {temp_request_billingsubmission_processCreateManyAndReturnArgs} args - Arguments to create many Temp_request_billingsubmission_processes.
+     * @example
+     * // Create many Temp_request_billingsubmission_processes
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.createManyAndReturn({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * 
+     * // Create many Temp_request_billingsubmission_processes and only return the `id`
+     * const temp_request_billingsubmission_processWithIdOnly = await prisma.temp_request_billingsubmission_process.createManyAndReturn({ 
+     *   select: { id: true },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * 
+     */
+    createManyAndReturn<T extends temp_request_billingsubmission_processCreateManyAndReturnArgs>(args?: SelectSubset<T, temp_request_billingsubmission_processCreateManyAndReturnArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "createManyAndReturn">>
+
+    /**
+     * Delete a Temp_request_billingsubmission_process.
+     * @param {temp_request_billingsubmission_processDeleteArgs} args - Arguments to delete one Temp_request_billingsubmission_process.
+     * @example
+     * // Delete one Temp_request_billingsubmission_process
+     * const Temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.delete({
+     *   where: {
+     *     // ... filter to delete one Temp_request_billingsubmission_process
+     *   }
+     * })
+     * 
+     */
+    delete<T extends temp_request_billingsubmission_processDeleteArgs>(args: SelectSubset<T, temp_request_billingsubmission_processDeleteArgs<ExtArgs>>): Prisma__temp_request_billingsubmission_processClient<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "delete">, never, ExtArgs>
+
+    /**
+     * Update one Temp_request_billingsubmission_process.
+     * @param {temp_request_billingsubmission_processUpdateArgs} args - Arguments to update one Temp_request_billingsubmission_process.
+     * @example
+     * // Update one Temp_request_billingsubmission_process
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.update({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    update<T extends temp_request_billingsubmission_processUpdateArgs>(args: SelectSubset<T, temp_request_billingsubmission_processUpdateArgs<ExtArgs>>): Prisma__temp_request_billingsubmission_processClient<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "update">, never, ExtArgs>
+
+    /**
+     * Delete zero or more Temp_request_billingsubmission_processes.
+     * @param {temp_request_billingsubmission_processDeleteManyArgs} args - Arguments to filter Temp_request_billingsubmission_processes to delete.
+     * @example
+     * // Delete a few Temp_request_billingsubmission_processes
+     * const { count } = await prisma.temp_request_billingsubmission_process.deleteMany({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     * 
+     */
+    deleteMany<T extends temp_request_billingsubmission_processDeleteManyArgs>(args?: SelectSubset<T, temp_request_billingsubmission_processDeleteManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Update zero or more Temp_request_billingsubmission_processes.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmission_processUpdateManyArgs} args - Arguments to update one or more rows.
+     * @example
+     * // Update many Temp_request_billingsubmission_processes
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.updateMany({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    updateMany<T extends temp_request_billingsubmission_processUpdateManyArgs>(args: SelectSubset<T, temp_request_billingsubmission_processUpdateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Create or update one Temp_request_billingsubmission_process.
+     * @param {temp_request_billingsubmission_processUpsertArgs} args - Arguments to update or create a Temp_request_billingsubmission_process.
+     * @example
+     * // Update or create a Temp_request_billingsubmission_process
+     * const temp_request_billingsubmission_process = await prisma.temp_request_billingsubmission_process.upsert({
+     *   create: {
+     *     // ... data to create a Temp_request_billingsubmission_process
+     *   },
+     *   update: {
+     *     // ... in case it already exists, update
+     *   },
+     *   where: {
+     *     // ... the filter for the Temp_request_billingsubmission_process we want to update
+     *   }
+     * })
+     */
+    upsert<T extends temp_request_billingsubmission_processUpsertArgs>(args: SelectSubset<T, temp_request_billingsubmission_processUpsertArgs<ExtArgs>>): Prisma__temp_request_billingsubmission_processClient<$Result.GetResult<Prisma.$temp_request_billingsubmission_processPayload<ExtArgs>, T, "upsert">, never, ExtArgs>
+
+
+    /**
+     * Count the number of Temp_request_billingsubmission_processes.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmission_processCountArgs} args - Arguments to filter Temp_request_billingsubmission_processes to count.
+     * @example
+     * // Count the number of Temp_request_billingsubmission_processes
+     * const count = await prisma.temp_request_billingsubmission_process.count({
+     *   where: {
+     *     // ... the filter for the Temp_request_billingsubmission_processes we want to count
+     *   }
+     * })
+    **/
+    count<T extends temp_request_billingsubmission_processCountArgs>(
+      args?: Subset<T, temp_request_billingsubmission_processCountArgs>,
+    ): Prisma.PrismaPromise<
+      T extends $Utils.Record<'select', any>
+        ? T['select'] extends true
+          ? number
+          : GetScalarType<T['select'], Temp_request_billingsubmission_processCountAggregateOutputType>
+        : number
+    >
+
+    /**
+     * Allows you to perform aggregations operations on a Temp_request_billingsubmission_process.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {Temp_request_billingsubmission_processAggregateArgs} args - Select which aggregations you would like to apply and on what fields.
+     * @example
+     * // Ordered by age ascending
+     * // Where email contains prisma.io
+     * // Limited to the 10 users
+     * const aggregations = await prisma.user.aggregate({
+     *   _avg: {
+     *     age: true,
+     *   },
+     *   where: {
+     *     email: {
+     *       contains: "prisma.io",
+     *     },
+     *   },
+     *   orderBy: {
+     *     age: "asc",
+     *   },
+     *   take: 10,
+     * })
+    **/
+    aggregate<T extends Temp_request_billingsubmission_processAggregateArgs>(args: Subset<T, Temp_request_billingsubmission_processAggregateArgs>): Prisma.PrismaPromise<GetTemp_request_billingsubmission_processAggregateType<T>>
+
+    /**
+     * Group by Temp_request_billingsubmission_process.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {temp_request_billingsubmission_processGroupByArgs} args - Group by arguments.
+     * @example
+     * // Group by city, order by createdAt, get count
+     * const result = await prisma.user.groupBy({
+     *   by: ['city', 'createdAt'],
+     *   orderBy: {
+     *     createdAt: true
+     *   },
+     *   _count: {
+     *     _all: true
+     *   },
+     * })
+     * 
+    **/
+    groupBy<
+      T extends temp_request_billingsubmission_processGroupByArgs,
+      HasSelectOrTake extends Or<
+        Extends<'skip', Keys<T>>,
+        Extends<'take', Keys<T>>
+      >,
+      OrderByArg extends True extends HasSelectOrTake
+        ? { orderBy: temp_request_billingsubmission_processGroupByArgs['orderBy'] }
+        : { orderBy?: temp_request_billingsubmission_processGroupByArgs['orderBy'] },
+      OrderFields extends ExcludeUnderscoreKeys<Keys<MaybeTupleToUnion<T['orderBy']>>>,
+      ByFields extends MaybeTupleToUnion<T['by']>,
+      ByValid extends Has<ByFields, OrderFields>,
+      HavingFields extends GetHavingFields<T['having']>,
+      HavingValid extends Has<ByFields, HavingFields>,
+      ByEmpty extends T['by'] extends never[] ? True : False,
+      InputErrors extends ByEmpty extends True
+      ? `Error: "by" must not be empty.`
+      : HavingValid extends False
+      ? {
+          [P in HavingFields]: P extends ByFields
+            ? never
+            : P extends string
+            ? `Error: Field "${P}" used in "having" needs to be provided in "by".`
+            : [
+                Error,
+                'Field ',
+                P,
+                ` in "having" needs to be provided in "by"`,
+              ]
+        }[HavingFields]
+      : 'take' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "take", you also need to provide "orderBy"'
+      : 'skip' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "skip", you also need to provide "orderBy"'
+      : ByValid extends True
+      ? {}
+      : {
+          [P in OrderFields]: P extends ByFields
+            ? never
+            : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+        }[OrderFields]
+    >(args: SubsetIntersection<T, temp_request_billingsubmission_processGroupByArgs, OrderByArg> & InputErrors): {} extends InputErrors ? GetTemp_request_billingsubmission_processGroupByPayload<T> : Prisma.PrismaPromise<InputErrors>
+  /**
+   * Fields of the temp_request_billingsubmission_process model
+   */
+  readonly fields: temp_request_billingsubmission_processFieldRefs;
+  }
+
+  /**
+   * The delegate class that acts as a "Promise-like" for temp_request_billingsubmission_process.
+   * Why is this prefixed with `Prisma__`?
+   * Because we want to prevent naming conflicts as mentioned in
+   * https://github.com/prisma/prisma-client-js/issues/707
+   */
+  export interface Prisma__temp_request_billingsubmission_processClient<T, Null = never, ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> extends Prisma.PrismaPromise<T> {
+    readonly [Symbol.toStringTag]: "PrismaPromise"
+    /**
+     * Attaches callbacks for the resolution and/or rejection of the Promise.
+     * @param onfulfilled The callback to execute when the Promise is resolved.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of which ever callback is executed.
+     */
+    then<TResult1 = T, TResult2 = never>(onfulfilled?: ((value: T) => TResult1 | PromiseLike<TResult1>) | undefined | null, onrejected?: ((reason: any) => TResult2 | PromiseLike<TResult2>) | undefined | null): $Utils.JsPromise<TResult1 | TResult2>
+    /**
+     * Attaches a callback for only the rejection of the Promise.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of the callback.
+     */
+    catch<TResult = never>(onrejected?: ((reason: any) => TResult | PromiseLike<TResult>) | undefined | null): $Utils.JsPromise<T | TResult>
+    /**
+     * Attaches a callback that is invoked when the Promise is settled (fulfilled or rejected). The
+     * resolved value cannot be modified from the callback.
+     * @param onfinally The callback to execute when the Promise is settled (fulfilled or rejected).
+     * @returns A Promise for the completion of the callback.
+     */
+    finally(onfinally?: (() => void) | undefined | null): $Utils.JsPromise<T>
+  }
+
+
+
+
+  /**
+   * Fields of the temp_request_billingsubmission_process model
+   */ 
+  interface temp_request_billingsubmission_processFieldRefs {
+    readonly id: FieldRef<"temp_request_billingsubmission_process", 'Int'>
+    readonly claimnumber: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly transaction_no: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly business_type: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly ipdopd: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly billingsubmissiondate: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly invoicedate: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly batchnumber: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly approvedamt: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly hn: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly vn: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly refid: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly filepath: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly uploadstatus: FieldRef<"temp_request_billingsubmission_process", 'String'>
+    readonly totalfile: FieldRef<"temp_request_billingsubmission_process", 'Int'>
+  }
+    
+
+  // Custom InputTypes
+  /**
+   * temp_request_billingsubmission_process findUnique
+   */
+  export type temp_request_billingsubmission_processFindUniqueArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission_process to fetch.
+     */
+    where: temp_request_billingsubmission_processWhereUniqueInput
+  }
+
+  /**
+   * temp_request_billingsubmission_process findUniqueOrThrow
+   */
+  export type temp_request_billingsubmission_processFindUniqueOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission_process to fetch.
+     */
+    where: temp_request_billingsubmission_processWhereUniqueInput
+  }
+
+  /**
+   * temp_request_billingsubmission_process findFirst
+   */
+  export type temp_request_billingsubmission_processFindFirstArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission_process to fetch.
+     */
+    where?: temp_request_billingsubmission_processWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of temp_request_billingsubmission_processes to fetch.
+     */
+    orderBy?: temp_request_billingsubmission_processOrderByWithRelationInput | temp_request_billingsubmission_processOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for temp_request_billingsubmission_processes.
+     */
+    cursor?: temp_request_billingsubmission_processWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` temp_request_billingsubmission_processes from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` temp_request_billingsubmission_processes.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of temp_request_billingsubmission_processes.
+     */
+    distinct?: Temp_request_billingsubmission_processScalarFieldEnum | Temp_request_billingsubmission_processScalarFieldEnum[]
+  }
+
+  /**
+   * temp_request_billingsubmission_process findFirstOrThrow
+   */
+  export type temp_request_billingsubmission_processFindFirstOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission_process to fetch.
+     */
+    where?: temp_request_billingsubmission_processWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of temp_request_billingsubmission_processes to fetch.
+     */
+    orderBy?: temp_request_billingsubmission_processOrderByWithRelationInput | temp_request_billingsubmission_processOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for temp_request_billingsubmission_processes.
+     */
+    cursor?: temp_request_billingsubmission_processWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` temp_request_billingsubmission_processes from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` temp_request_billingsubmission_processes.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of temp_request_billingsubmission_processes.
+     */
+    distinct?: Temp_request_billingsubmission_processScalarFieldEnum | Temp_request_billingsubmission_processScalarFieldEnum[]
+  }
+
+  /**
+   * temp_request_billingsubmission_process findMany
+   */
+  export type temp_request_billingsubmission_processFindManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * Filter, which temp_request_billingsubmission_processes to fetch.
+     */
+    where?: temp_request_billingsubmission_processWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of temp_request_billingsubmission_processes to fetch.
+     */
+    orderBy?: temp_request_billingsubmission_processOrderByWithRelationInput | temp_request_billingsubmission_processOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for listing temp_request_billingsubmission_processes.
+     */
+    cursor?: temp_request_billingsubmission_processWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` temp_request_billingsubmission_processes from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` temp_request_billingsubmission_processes.
+     */
+    skip?: number
+    distinct?: Temp_request_billingsubmission_processScalarFieldEnum | Temp_request_billingsubmission_processScalarFieldEnum[]
+  }
+
+  /**
+   * temp_request_billingsubmission_process create
+   */
+  export type temp_request_billingsubmission_processCreateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * The data needed to create a temp_request_billingsubmission_process.
+     */
+    data: XOR<temp_request_billingsubmission_processCreateInput, temp_request_billingsubmission_processUncheckedCreateInput>
+  }
+
+  /**
+   * temp_request_billingsubmission_process createMany
+   */
+  export type temp_request_billingsubmission_processCreateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to create many temp_request_billingsubmission_processes.
+     */
+    data: temp_request_billingsubmission_processCreateManyInput | temp_request_billingsubmission_processCreateManyInput[]
+    skipDuplicates?: boolean
+  }
+
+  /**
+   * temp_request_billingsubmission_process createManyAndReturn
+   */
+  export type temp_request_billingsubmission_processCreateManyAndReturnArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelectCreateManyAndReturn<ExtArgs> | null
+    /**
+     * The data used to create many temp_request_billingsubmission_processes.
+     */
+    data: temp_request_billingsubmission_processCreateManyInput | temp_request_billingsubmission_processCreateManyInput[]
+    skipDuplicates?: boolean
+  }
+
+  /**
+   * temp_request_billingsubmission_process update
+   */
+  export type temp_request_billingsubmission_processUpdateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * The data needed to update a temp_request_billingsubmission_process.
+     */
+    data: XOR<temp_request_billingsubmission_processUpdateInput, temp_request_billingsubmission_processUncheckedUpdateInput>
+    /**
+     * Choose, which temp_request_billingsubmission_process to update.
+     */
+    where: temp_request_billingsubmission_processWhereUniqueInput
+  }
+
+  /**
+   * temp_request_billingsubmission_process updateMany
+   */
+  export type temp_request_billingsubmission_processUpdateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to update temp_request_billingsubmission_processes.
+     */
+    data: XOR<temp_request_billingsubmission_processUpdateManyMutationInput, temp_request_billingsubmission_processUncheckedUpdateManyInput>
+    /**
+     * Filter which temp_request_billingsubmission_processes to update
+     */
+    where?: temp_request_billingsubmission_processWhereInput
+  }
+
+  /**
+   * temp_request_billingsubmission_process upsert
+   */
+  export type temp_request_billingsubmission_processUpsertArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * The filter to search for the temp_request_billingsubmission_process to update in case it exists.
+     */
+    where: temp_request_billingsubmission_processWhereUniqueInput
+    /**
+     * In case the temp_request_billingsubmission_process found by the `where` argument doesn't exist, create a new temp_request_billingsubmission_process with this data.
+     */
+    create: XOR<temp_request_billingsubmission_processCreateInput, temp_request_billingsubmission_processUncheckedCreateInput>
+    /**
+     * In case the temp_request_billingsubmission_process was found with the provided `where` argument, update it with this data.
+     */
+    update: XOR<temp_request_billingsubmission_processUpdateInput, temp_request_billingsubmission_processUncheckedUpdateInput>
+  }
+
+  /**
+   * temp_request_billingsubmission_process delete
+   */
+  export type temp_request_billingsubmission_processDeleteArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+    /**
+     * Filter which temp_request_billingsubmission_process to delete.
+     */
+    where: temp_request_billingsubmission_processWhereUniqueInput
+  }
+
+  /**
+   * temp_request_billingsubmission_process deleteMany
+   */
+  export type temp_request_billingsubmission_processDeleteManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which temp_request_billingsubmission_processes to delete
+     */
+    where?: temp_request_billingsubmission_processWhereInput
+  }
+
+  /**
+   * temp_request_billingsubmission_process without action
+   */
+  export type temp_request_billingsubmission_processDefaultArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the temp_request_billingsubmission_process
+     */
+    select?: temp_request_billingsubmission_processSelect<ExtArgs> | null
+  }
+
+
+  /**
    * Enums
    */
 
@@ -37244,6 +40494,60 @@ export namespace Prisma {
   };
 
   export type PackagebundleScalarFieldEnum = (typeof PackagebundleScalarFieldEnum)[keyof typeof PackagebundleScalarFieldEnum]
+
+
+  export const PolicynumbertransactionsScalarFieldEnum: {
+    id: 'id',
+    refid: 'refid',
+    hn: 'hn',
+    vn: 'vn',
+    policynumber: 'policynumber',
+    rulenumber: 'rulenumber',
+    planname: 'planname',
+    policynumbertype: 'policynumbertype',
+    messageth: 'messageth'
+  };
+
+  export type PolicynumbertransactionsScalarFieldEnum = (typeof PolicynumbertransactionsScalarFieldEnum)[keyof typeof PolicynumbertransactionsScalarFieldEnum]
+
+
+  export const Temp_request_billingsubmissionScalarFieldEnum: {
+    id: 'id',
+    claimnumber: 'claimnumber',
+    transaction_no: 'transaction_no',
+    business_type: 'business_type',
+    ipdopd: 'ipdopd',
+    hospitalname: 'hospitalname',
+    username: 'username',
+    billingsubmissiondate: 'billingsubmissiondate',
+    invoicenum: 'invoicenum',
+    invoicedate: 'invoicedate',
+    batchnumber: 'batchnumber',
+    approvedamt: 'approvedamt'
+  };
+
+  export type Temp_request_billingsubmissionScalarFieldEnum = (typeof Temp_request_billingsubmissionScalarFieldEnum)[keyof typeof Temp_request_billingsubmissionScalarFieldEnum]
+
+
+  export const Temp_request_billingsubmission_processScalarFieldEnum: {
+    id: 'id',
+    claimnumber: 'claimnumber',
+    transaction_no: 'transaction_no',
+    business_type: 'business_type',
+    ipdopd: 'ipdopd',
+    billingsubmissiondate: 'billingsubmissiondate',
+    invoicedate: 'invoicedate',
+    batchnumber: 'batchnumber',
+    approvedamt: 'approvedamt',
+    hn: 'hn',
+    vn: 'vn',
+    refid: 'refid',
+    filepath: 'filepath',
+    uploadstatus: 'uploadstatus',
+    totalfile: 'totalfile'
+  };
+
+  export type Temp_request_billingsubmission_processScalarFieldEnum = (typeof Temp_request_billingsubmission_processScalarFieldEnum)[keyof typeof Temp_request_billingsubmission_processScalarFieldEnum]
 
 
   export const SortOrder: {
@@ -39962,6 +43266,273 @@ export namespace Prisma {
     billingdiscount?: StringNullableWithAggregatesFilter<"packagebundle"> | string | null
     billingnetamount?: StringNullableWithAggregatesFilter<"packagebundle"> | string | null
     totalbillamount?: StringNullableWithAggregatesFilter<"packagebundle"> | string | null
+  }
+
+  export type policynumbertransactionsWhereInput = {
+    AND?: policynumbertransactionsWhereInput | policynumbertransactionsWhereInput[]
+    OR?: policynumbertransactionsWhereInput[]
+    NOT?: policynumbertransactionsWhereInput | policynumbertransactionsWhereInput[]
+    id?: IntFilter<"policynumbertransactions"> | number
+    refid?: StringNullableFilter<"policynumbertransactions"> | string | null
+    hn?: StringNullableFilter<"policynumbertransactions"> | string | null
+    vn?: StringNullableFilter<"policynumbertransactions"> | string | null
+    policynumber?: StringNullableFilter<"policynumbertransactions"> | string | null
+    rulenumber?: StringNullableFilter<"policynumbertransactions"> | string | null
+    planname?: StringNullableFilter<"policynumbertransactions"> | string | null
+    policynumbertype?: StringNullableFilter<"policynumbertransactions"> | string | null
+    messageth?: StringNullableFilter<"policynumbertransactions"> | string | null
+  }
+
+  export type policynumbertransactionsOrderByWithRelationInput = {
+    id?: SortOrder
+    refid?: SortOrderInput | SortOrder
+    hn?: SortOrderInput | SortOrder
+    vn?: SortOrderInput | SortOrder
+    policynumber?: SortOrderInput | SortOrder
+    rulenumber?: SortOrderInput | SortOrder
+    planname?: SortOrderInput | SortOrder
+    policynumbertype?: SortOrderInput | SortOrder
+    messageth?: SortOrderInput | SortOrder
+  }
+
+  export type policynumbertransactionsWhereUniqueInput = Prisma.AtLeast<{
+    id?: number
+    AND?: policynumbertransactionsWhereInput | policynumbertransactionsWhereInput[]
+    OR?: policynumbertransactionsWhereInput[]
+    NOT?: policynumbertransactionsWhereInput | policynumbertransactionsWhereInput[]
+    refid?: StringNullableFilter<"policynumbertransactions"> | string | null
+    hn?: StringNullableFilter<"policynumbertransactions"> | string | null
+    vn?: StringNullableFilter<"policynumbertransactions"> | string | null
+    policynumber?: StringNullableFilter<"policynumbertransactions"> | string | null
+    rulenumber?: StringNullableFilter<"policynumbertransactions"> | string | null
+    planname?: StringNullableFilter<"policynumbertransactions"> | string | null
+    policynumbertype?: StringNullableFilter<"policynumbertransactions"> | string | null
+    messageth?: StringNullableFilter<"policynumbertransactions"> | string | null
+  }, "id">
+
+  export type policynumbertransactionsOrderByWithAggregationInput = {
+    id?: SortOrder
+    refid?: SortOrderInput | SortOrder
+    hn?: SortOrderInput | SortOrder
+    vn?: SortOrderInput | SortOrder
+    policynumber?: SortOrderInput | SortOrder
+    rulenumber?: SortOrderInput | SortOrder
+    planname?: SortOrderInput | SortOrder
+    policynumbertype?: SortOrderInput | SortOrder
+    messageth?: SortOrderInput | SortOrder
+    _count?: policynumbertransactionsCountOrderByAggregateInput
+    _avg?: policynumbertransactionsAvgOrderByAggregateInput
+    _max?: policynumbertransactionsMaxOrderByAggregateInput
+    _min?: policynumbertransactionsMinOrderByAggregateInput
+    _sum?: policynumbertransactionsSumOrderByAggregateInput
+  }
+
+  export type policynumbertransactionsScalarWhereWithAggregatesInput = {
+    AND?: policynumbertransactionsScalarWhereWithAggregatesInput | policynumbertransactionsScalarWhereWithAggregatesInput[]
+    OR?: policynumbertransactionsScalarWhereWithAggregatesInput[]
+    NOT?: policynumbertransactionsScalarWhereWithAggregatesInput | policynumbertransactionsScalarWhereWithAggregatesInput[]
+    id?: IntWithAggregatesFilter<"policynumbertransactions"> | number
+    refid?: StringNullableWithAggregatesFilter<"policynumbertransactions"> | string | null
+    hn?: StringNullableWithAggregatesFilter<"policynumbertransactions"> | string | null
+    vn?: StringNullableWithAggregatesFilter<"policynumbertransactions"> | string | null
+    policynumber?: StringNullableWithAggregatesFilter<"policynumbertransactions"> | string | null
+    rulenumber?: StringNullableWithAggregatesFilter<"policynumbertransactions"> | string | null
+    planname?: StringNullableWithAggregatesFilter<"policynumbertransactions"> | string | null
+    policynumbertype?: StringNullableWithAggregatesFilter<"policynumbertransactions"> | string | null
+    messageth?: StringNullableWithAggregatesFilter<"policynumbertransactions"> | string | null
+  }
+
+  export type temp_request_billingsubmissionWhereInput = {
+    AND?: temp_request_billingsubmissionWhereInput | temp_request_billingsubmissionWhereInput[]
+    OR?: temp_request_billingsubmissionWhereInput[]
+    NOT?: temp_request_billingsubmissionWhereInput | temp_request_billingsubmissionWhereInput[]
+    id?: IntFilter<"temp_request_billingsubmission"> | number
+    claimnumber?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    transaction_no?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    business_type?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    ipdopd?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    hospitalname?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    username?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    billingsubmissiondate?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    invoicenum?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    invoicedate?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    batchnumber?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    approvedamt?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+  }
+
+  export type temp_request_billingsubmissionOrderByWithRelationInput = {
+    id?: SortOrder
+    claimnumber?: SortOrderInput | SortOrder
+    transaction_no?: SortOrderInput | SortOrder
+    business_type?: SortOrderInput | SortOrder
+    ipdopd?: SortOrderInput | SortOrder
+    hospitalname?: SortOrderInput | SortOrder
+    username?: SortOrderInput | SortOrder
+    billingsubmissiondate?: SortOrderInput | SortOrder
+    invoicenum?: SortOrderInput | SortOrder
+    invoicedate?: SortOrderInput | SortOrder
+    batchnumber?: SortOrderInput | SortOrder
+    approvedamt?: SortOrderInput | SortOrder
+  }
+
+  export type temp_request_billingsubmissionWhereUniqueInput = Prisma.AtLeast<{
+    id?: number
+    AND?: temp_request_billingsubmissionWhereInput | temp_request_billingsubmissionWhereInput[]
+    OR?: temp_request_billingsubmissionWhereInput[]
+    NOT?: temp_request_billingsubmissionWhereInput | temp_request_billingsubmissionWhereInput[]
+    claimnumber?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    transaction_no?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    business_type?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    ipdopd?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    hospitalname?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    username?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    billingsubmissiondate?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    invoicenum?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    invoicedate?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    batchnumber?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+    approvedamt?: StringNullableFilter<"temp_request_billingsubmission"> | string | null
+  }, "id">
+
+  export type temp_request_billingsubmissionOrderByWithAggregationInput = {
+    id?: SortOrder
+    claimnumber?: SortOrderInput | SortOrder
+    transaction_no?: SortOrderInput | SortOrder
+    business_type?: SortOrderInput | SortOrder
+    ipdopd?: SortOrderInput | SortOrder
+    hospitalname?: SortOrderInput | SortOrder
+    username?: SortOrderInput | SortOrder
+    billingsubmissiondate?: SortOrderInput | SortOrder
+    invoicenum?: SortOrderInput | SortOrder
+    invoicedate?: SortOrderInput | SortOrder
+    batchnumber?: SortOrderInput | SortOrder
+    approvedamt?: SortOrderInput | SortOrder
+    _count?: temp_request_billingsubmissionCountOrderByAggregateInput
+    _avg?: temp_request_billingsubmissionAvgOrderByAggregateInput
+    _max?: temp_request_billingsubmissionMaxOrderByAggregateInput
+    _min?: temp_request_billingsubmissionMinOrderByAggregateInput
+    _sum?: temp_request_billingsubmissionSumOrderByAggregateInput
+  }
+
+  export type temp_request_billingsubmissionScalarWhereWithAggregatesInput = {
+    AND?: temp_request_billingsubmissionScalarWhereWithAggregatesInput | temp_request_billingsubmissionScalarWhereWithAggregatesInput[]
+    OR?: temp_request_billingsubmissionScalarWhereWithAggregatesInput[]
+    NOT?: temp_request_billingsubmissionScalarWhereWithAggregatesInput | temp_request_billingsubmissionScalarWhereWithAggregatesInput[]
+    id?: IntWithAggregatesFilter<"temp_request_billingsubmission"> | number
+    claimnumber?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    transaction_no?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    business_type?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    ipdopd?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    hospitalname?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    username?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    billingsubmissiondate?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    invoicenum?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    invoicedate?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    batchnumber?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+    approvedamt?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission"> | string | null
+  }
+
+  export type temp_request_billingsubmission_processWhereInput = {
+    AND?: temp_request_billingsubmission_processWhereInput | temp_request_billingsubmission_processWhereInput[]
+    OR?: temp_request_billingsubmission_processWhereInput[]
+    NOT?: temp_request_billingsubmission_processWhereInput | temp_request_billingsubmission_processWhereInput[]
+    id?: IntFilter<"temp_request_billingsubmission_process"> | number
+    claimnumber?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    transaction_no?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    business_type?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    ipdopd?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    billingsubmissiondate?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    invoicedate?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    batchnumber?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    approvedamt?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    hn?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    vn?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    refid?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    filepath?: StringFilter<"temp_request_billingsubmission_process"> | string
+    uploadstatus?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    totalfile?: IntNullableFilter<"temp_request_billingsubmission_process"> | number | null
+  }
+
+  export type temp_request_billingsubmission_processOrderByWithRelationInput = {
+    id?: SortOrder
+    claimnumber?: SortOrderInput | SortOrder
+    transaction_no?: SortOrderInput | SortOrder
+    business_type?: SortOrderInput | SortOrder
+    ipdopd?: SortOrderInput | SortOrder
+    billingsubmissiondate?: SortOrderInput | SortOrder
+    invoicedate?: SortOrderInput | SortOrder
+    batchnumber?: SortOrderInput | SortOrder
+    approvedamt?: SortOrderInput | SortOrder
+    hn?: SortOrderInput | SortOrder
+    vn?: SortOrderInput | SortOrder
+    refid?: SortOrderInput | SortOrder
+    filepath?: SortOrder
+    uploadstatus?: SortOrderInput | SortOrder
+    totalfile?: SortOrderInput | SortOrder
+  }
+
+  export type temp_request_billingsubmission_processWhereUniqueInput = Prisma.AtLeast<{
+    id?: number
+    AND?: temp_request_billingsubmission_processWhereInput | temp_request_billingsubmission_processWhereInput[]
+    OR?: temp_request_billingsubmission_processWhereInput[]
+    NOT?: temp_request_billingsubmission_processWhereInput | temp_request_billingsubmission_processWhereInput[]
+    claimnumber?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    transaction_no?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    business_type?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    ipdopd?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    billingsubmissiondate?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    invoicedate?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    batchnumber?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    approvedamt?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    hn?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    vn?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    refid?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    filepath?: StringFilter<"temp_request_billingsubmission_process"> | string
+    uploadstatus?: StringNullableFilter<"temp_request_billingsubmission_process"> | string | null
+    totalfile?: IntNullableFilter<"temp_request_billingsubmission_process"> | number | null
+  }, "id">
+
+  export type temp_request_billingsubmission_processOrderByWithAggregationInput = {
+    id?: SortOrder
+    claimnumber?: SortOrderInput | SortOrder
+    transaction_no?: SortOrderInput | SortOrder
+    business_type?: SortOrderInput | SortOrder
+    ipdopd?: SortOrderInput | SortOrder
+    billingsubmissiondate?: SortOrderInput | SortOrder
+    invoicedate?: SortOrderInput | SortOrder
+    batchnumber?: SortOrderInput | SortOrder
+    approvedamt?: SortOrderInput | SortOrder
+    hn?: SortOrderInput | SortOrder
+    vn?: SortOrderInput | SortOrder
+    refid?: SortOrderInput | SortOrder
+    filepath?: SortOrder
+    uploadstatus?: SortOrderInput | SortOrder
+    totalfile?: SortOrderInput | SortOrder
+    _count?: temp_request_billingsubmission_processCountOrderByAggregateInput
+    _avg?: temp_request_billingsubmission_processAvgOrderByAggregateInput
+    _max?: temp_request_billingsubmission_processMaxOrderByAggregateInput
+    _min?: temp_request_billingsubmission_processMinOrderByAggregateInput
+    _sum?: temp_request_billingsubmission_processSumOrderByAggregateInput
+  }
+
+  export type temp_request_billingsubmission_processScalarWhereWithAggregatesInput = {
+    AND?: temp_request_billingsubmission_processScalarWhereWithAggregatesInput | temp_request_billingsubmission_processScalarWhereWithAggregatesInput[]
+    OR?: temp_request_billingsubmission_processScalarWhereWithAggregatesInput[]
+    NOT?: temp_request_billingsubmission_processScalarWhereWithAggregatesInput | temp_request_billingsubmission_processScalarWhereWithAggregatesInput[]
+    id?: IntWithAggregatesFilter<"temp_request_billingsubmission_process"> | number
+    claimnumber?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    transaction_no?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    business_type?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    ipdopd?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    billingsubmissiondate?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    invoicedate?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    batchnumber?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    approvedamt?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    hn?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    vn?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    refid?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    filepath?: StringWithAggregatesFilter<"temp_request_billingsubmission_process"> | string
+    uploadstatus?: StringNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | string | null
+    totalfile?: IntNullableWithAggregatesFilter<"temp_request_billingsubmission_process"> | number | null
   }
 
   export type accidentcauseover45daysCreateInput = {
@@ -42734,6 +46305,312 @@ export namespace Prisma {
     totalbillamount?: NullableStringFieldUpdateOperationsInput | string | null
   }
 
+  export type policynumbertransactionsCreateInput = {
+    refid?: string | null
+    hn?: string | null
+    vn?: string | null
+    policynumber?: string | null
+    rulenumber?: string | null
+    planname?: string | null
+    policynumbertype?: string | null
+    messageth?: string | null
+  }
+
+  export type policynumbertransactionsUncheckedCreateInput = {
+    id?: number
+    refid?: string | null
+    hn?: string | null
+    vn?: string | null
+    policynumber?: string | null
+    rulenumber?: string | null
+    planname?: string | null
+    policynumbertype?: string | null
+    messageth?: string | null
+  }
+
+  export type policynumbertransactionsUpdateInput = {
+    refid?: NullableStringFieldUpdateOperationsInput | string | null
+    hn?: NullableStringFieldUpdateOperationsInput | string | null
+    vn?: NullableStringFieldUpdateOperationsInput | string | null
+    policynumber?: NullableStringFieldUpdateOperationsInput | string | null
+    rulenumber?: NullableStringFieldUpdateOperationsInput | string | null
+    planname?: NullableStringFieldUpdateOperationsInput | string | null
+    policynumbertype?: NullableStringFieldUpdateOperationsInput | string | null
+    messageth?: NullableStringFieldUpdateOperationsInput | string | null
+  }
+
+  export type policynumbertransactionsUncheckedUpdateInput = {
+    id?: IntFieldUpdateOperationsInput | number
+    refid?: NullableStringFieldUpdateOperationsInput | string | null
+    hn?: NullableStringFieldUpdateOperationsInput | string | null
+    vn?: NullableStringFieldUpdateOperationsInput | string | null
+    policynumber?: NullableStringFieldUpdateOperationsInput | string | null
+    rulenumber?: NullableStringFieldUpdateOperationsInput | string | null
+    planname?: NullableStringFieldUpdateOperationsInput | string | null
+    policynumbertype?: NullableStringFieldUpdateOperationsInput | string | null
+    messageth?: NullableStringFieldUpdateOperationsInput | string | null
+  }
+
+  export type policynumbertransactionsCreateManyInput = {
+    id?: number
+    refid?: string | null
+    hn?: string | null
+    vn?: string | null
+    policynumber?: string | null
+    rulenumber?: string | null
+    planname?: string | null
+    policynumbertype?: string | null
+    messageth?: string | null
+  }
+
+  export type policynumbertransactionsUpdateManyMutationInput = {
+    refid?: NullableStringFieldUpdateOperationsInput | string | null
+    hn?: NullableStringFieldUpdateOperationsInput | string | null
+    vn?: NullableStringFieldUpdateOperationsInput | string | null
+    policynumber?: NullableStringFieldUpdateOperationsInput | string | null
+    rulenumber?: NullableStringFieldUpdateOperationsInput | string | null
+    planname?: NullableStringFieldUpdateOperationsInput | string | null
+    policynumbertype?: NullableStringFieldUpdateOperationsInput | string | null
+    messageth?: NullableStringFieldUpdateOperationsInput | string | null
+  }
+
+  export type policynumbertransactionsUncheckedUpdateManyInput = {
+    id?: IntFieldUpdateOperationsInput | number
+    refid?: NullableStringFieldUpdateOperationsInput | string | null
+    hn?: NullableStringFieldUpdateOperationsInput | string | null
+    vn?: NullableStringFieldUpdateOperationsInput | string | null
+    policynumber?: NullableStringFieldUpdateOperationsInput | string | null
+    rulenumber?: NullableStringFieldUpdateOperationsInput | string | null
+    planname?: NullableStringFieldUpdateOperationsInput | string | null
+    policynumbertype?: NullableStringFieldUpdateOperationsInput | string | null
+    messageth?: NullableStringFieldUpdateOperationsInput | string | null
+  }
+
+  export type temp_request_billingsubmissionCreateInput = {
+    claimnumber?: string | null
+    transaction_no?: string | null
+    business_type?: string | null
+    ipdopd?: string | null
+    hospitalname?: string | null
+    username?: string | null
+    billingsubmissiondate?: string | null
+    invoicenum?: string | null
+    invoicedate?: string | null
+    batchnumber?: string | null
+    approvedamt?: string | null
+  }
+
+  export type temp_request_billingsubmissionUncheckedCreateInput = {
+    id?: number
+    claimnumber?: string | null
+    transaction_no?: string | null
+    business_type?: string | null
+    ipdopd?: string | null
+    hospitalname?: string | null
+    username?: string | null
+    billingsubmissiondate?: string | null
+    invoicenum?: string | null
+    invoicedate?: string | null
+    batchnumber?: string | null
+    approvedamt?: string | null
+  }
+
+  export type temp_request_billingsubmissionUpdateInput = {
+    claimnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    transaction_no?: NullableStringFieldUpdateOperationsInput | string | null
+    business_type?: NullableStringFieldUpdateOperationsInput | string | null
+    ipdopd?: NullableStringFieldUpdateOperationsInput | string | null
+    hospitalname?: NullableStringFieldUpdateOperationsInput | string | null
+    username?: NullableStringFieldUpdateOperationsInput | string | null
+    billingsubmissiondate?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicenum?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicedate?: NullableStringFieldUpdateOperationsInput | string | null
+    batchnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    approvedamt?: NullableStringFieldUpdateOperationsInput | string | null
+  }
+
+  export type temp_request_billingsubmissionUncheckedUpdateInput = {
+    id?: IntFieldUpdateOperationsInput | number
+    claimnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    transaction_no?: NullableStringFieldUpdateOperationsInput | string | null
+    business_type?: NullableStringFieldUpdateOperationsInput | string | null
+    ipdopd?: NullableStringFieldUpdateOperationsInput | string | null
+    hospitalname?: NullableStringFieldUpdateOperationsInput | string | null
+    username?: NullableStringFieldUpdateOperationsInput | string | null
+    billingsubmissiondate?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicenum?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicedate?: NullableStringFieldUpdateOperationsInput | string | null
+    batchnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    approvedamt?: NullableStringFieldUpdateOperationsInput | string | null
+  }
+
+  export type temp_request_billingsubmissionCreateManyInput = {
+    id?: number
+    claimnumber?: string | null
+    transaction_no?: string | null
+    business_type?: string | null
+    ipdopd?: string | null
+    hospitalname?: string | null
+    username?: string | null
+    billingsubmissiondate?: string | null
+    invoicenum?: string | null
+    invoicedate?: string | null
+    batchnumber?: string | null
+    approvedamt?: string | null
+  }
+
+  export type temp_request_billingsubmissionUpdateManyMutationInput = {
+    claimnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    transaction_no?: NullableStringFieldUpdateOperationsInput | string | null
+    business_type?: NullableStringFieldUpdateOperationsInput | string | null
+    ipdopd?: NullableStringFieldUpdateOperationsInput | string | null
+    hospitalname?: NullableStringFieldUpdateOperationsInput | string | null
+    username?: NullableStringFieldUpdateOperationsInput | string | null
+    billingsubmissiondate?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicenum?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicedate?: NullableStringFieldUpdateOperationsInput | string | null
+    batchnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    approvedamt?: NullableStringFieldUpdateOperationsInput | string | null
+  }
+
+  export type temp_request_billingsubmissionUncheckedUpdateManyInput = {
+    id?: IntFieldUpdateOperationsInput | number
+    claimnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    transaction_no?: NullableStringFieldUpdateOperationsInput | string | null
+    business_type?: NullableStringFieldUpdateOperationsInput | string | null
+    ipdopd?: NullableStringFieldUpdateOperationsInput | string | null
+    hospitalname?: NullableStringFieldUpdateOperationsInput | string | null
+    username?: NullableStringFieldUpdateOperationsInput | string | null
+    billingsubmissiondate?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicenum?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicedate?: NullableStringFieldUpdateOperationsInput | string | null
+    batchnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    approvedamt?: NullableStringFieldUpdateOperationsInput | string | null
+  }
+
+  export type temp_request_billingsubmission_processCreateInput = {
+    claimnumber?: string | null
+    transaction_no?: string | null
+    business_type?: string | null
+    ipdopd?: string | null
+    billingsubmissiondate?: string | null
+    invoicedate?: string | null
+    batchnumber?: string | null
+    approvedamt?: string | null
+    hn?: string | null
+    vn?: string | null
+    refid?: string | null
+    filepath: string
+    uploadstatus?: string | null
+    totalfile?: number | null
+  }
+
+  export type temp_request_billingsubmission_processUncheckedCreateInput = {
+    id?: number
+    claimnumber?: string | null
+    transaction_no?: string | null
+    business_type?: string | null
+    ipdopd?: string | null
+    billingsubmissiondate?: string | null
+    invoicedate?: string | null
+    batchnumber?: string | null
+    approvedamt?: string | null
+    hn?: string | null
+    vn?: string | null
+    refid?: string | null
+    filepath: string
+    uploadstatus?: string | null
+    totalfile?: number | null
+  }
+
+  export type temp_request_billingsubmission_processUpdateInput = {
+    claimnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    transaction_no?: NullableStringFieldUpdateOperationsInput | string | null
+    business_type?: NullableStringFieldUpdateOperationsInput | string | null
+    ipdopd?: NullableStringFieldUpdateOperationsInput | string | null
+    billingsubmissiondate?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicedate?: NullableStringFieldUpdateOperationsInput | string | null
+    batchnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    approvedamt?: NullableStringFieldUpdateOperationsInput | string | null
+    hn?: NullableStringFieldUpdateOperationsInput | string | null
+    vn?: NullableStringFieldUpdateOperationsInput | string | null
+    refid?: NullableStringFieldUpdateOperationsInput | string | null
+    filepath?: StringFieldUpdateOperationsInput | string
+    uploadstatus?: NullableStringFieldUpdateOperationsInput | string | null
+    totalfile?: NullableIntFieldUpdateOperationsInput | number | null
+  }
+
+  export type temp_request_billingsubmission_processUncheckedUpdateInput = {
+    id?: IntFieldUpdateOperationsInput | number
+    claimnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    transaction_no?: NullableStringFieldUpdateOperationsInput | string | null
+    business_type?: NullableStringFieldUpdateOperationsInput | string | null
+    ipdopd?: NullableStringFieldUpdateOperationsInput | string | null
+    billingsubmissiondate?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicedate?: NullableStringFieldUpdateOperationsInput | string | null
+    batchnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    approvedamt?: NullableStringFieldUpdateOperationsInput | string | null
+    hn?: NullableStringFieldUpdateOperationsInput | string | null
+    vn?: NullableStringFieldUpdateOperationsInput | string | null
+    refid?: NullableStringFieldUpdateOperationsInput | string | null
+    filepath?: StringFieldUpdateOperationsInput | string
+    uploadstatus?: NullableStringFieldUpdateOperationsInput | string | null
+    totalfile?: NullableIntFieldUpdateOperationsInput | number | null
+  }
+
+  export type temp_request_billingsubmission_processCreateManyInput = {
+    id?: number
+    claimnumber?: string | null
+    transaction_no?: string | null
+    business_type?: string | null
+    ipdopd?: string | null
+    billingsubmissiondate?: string | null
+    invoicedate?: string | null
+    batchnumber?: string | null
+    approvedamt?: string | null
+    hn?: string | null
+    vn?: string | null
+    refid?: string | null
+    filepath: string
+    uploadstatus?: string | null
+    totalfile?: number | null
+  }
+
+  export type temp_request_billingsubmission_processUpdateManyMutationInput = {
+    claimnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    transaction_no?: NullableStringFieldUpdateOperationsInput | string | null
+    business_type?: NullableStringFieldUpdateOperationsInput | string | null
+    ipdopd?: NullableStringFieldUpdateOperationsInput | string | null
+    billingsubmissiondate?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicedate?: NullableStringFieldUpdateOperationsInput | string | null
+    batchnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    approvedamt?: NullableStringFieldUpdateOperationsInput | string | null
+    hn?: NullableStringFieldUpdateOperationsInput | string | null
+    vn?: NullableStringFieldUpdateOperationsInput | string | null
+    refid?: NullableStringFieldUpdateOperationsInput | string | null
+    filepath?: StringFieldUpdateOperationsInput | string
+    uploadstatus?: NullableStringFieldUpdateOperationsInput | string | null
+    totalfile?: NullableIntFieldUpdateOperationsInput | number | null
+  }
+
+  export type temp_request_billingsubmission_processUncheckedUpdateManyInput = {
+    id?: IntFieldUpdateOperationsInput | number
+    claimnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    transaction_no?: NullableStringFieldUpdateOperationsInput | string | null
+    business_type?: NullableStringFieldUpdateOperationsInput | string | null
+    ipdopd?: NullableStringFieldUpdateOperationsInput | string | null
+    billingsubmissiondate?: NullableStringFieldUpdateOperationsInput | string | null
+    invoicedate?: NullableStringFieldUpdateOperationsInput | string | null
+    batchnumber?: NullableStringFieldUpdateOperationsInput | string | null
+    approvedamt?: NullableStringFieldUpdateOperationsInput | string | null
+    hn?: NullableStringFieldUpdateOperationsInput | string | null
+    vn?: NullableStringFieldUpdateOperationsInput | string | null
+    refid?: NullableStringFieldUpdateOperationsInput | string | null
+    filepath?: StringFieldUpdateOperationsInput | string
+    uploadstatus?: NullableStringFieldUpdateOperationsInput | string | null
+    totalfile?: NullableIntFieldUpdateOperationsInput | number | null
+  }
+
   export type IntFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel>
     in?: number[] | ListIntFieldRefInput<$PrismaModel>
@@ -44790,6 +48667,167 @@ export namespace Prisma {
 
   export type packagebundleSumOrderByAggregateInput = {
     id?: SortOrder
+  }
+
+  export type policynumbertransactionsCountOrderByAggregateInput = {
+    id?: SortOrder
+    refid?: SortOrder
+    hn?: SortOrder
+    vn?: SortOrder
+    policynumber?: SortOrder
+    rulenumber?: SortOrder
+    planname?: SortOrder
+    policynumbertype?: SortOrder
+    messageth?: SortOrder
+  }
+
+  export type policynumbertransactionsAvgOrderByAggregateInput = {
+    id?: SortOrder
+  }
+
+  export type policynumbertransactionsMaxOrderByAggregateInput = {
+    id?: SortOrder
+    refid?: SortOrder
+    hn?: SortOrder
+    vn?: SortOrder
+    policynumber?: SortOrder
+    rulenumber?: SortOrder
+    planname?: SortOrder
+    policynumbertype?: SortOrder
+    messageth?: SortOrder
+  }
+
+  export type policynumbertransactionsMinOrderByAggregateInput = {
+    id?: SortOrder
+    refid?: SortOrder
+    hn?: SortOrder
+    vn?: SortOrder
+    policynumber?: SortOrder
+    rulenumber?: SortOrder
+    planname?: SortOrder
+    policynumbertype?: SortOrder
+    messageth?: SortOrder
+  }
+
+  export type policynumbertransactionsSumOrderByAggregateInput = {
+    id?: SortOrder
+  }
+
+  export type temp_request_billingsubmissionCountOrderByAggregateInput = {
+    id?: SortOrder
+    claimnumber?: SortOrder
+    transaction_no?: SortOrder
+    business_type?: SortOrder
+    ipdopd?: SortOrder
+    hospitalname?: SortOrder
+    username?: SortOrder
+    billingsubmissiondate?: SortOrder
+    invoicenum?: SortOrder
+    invoicedate?: SortOrder
+    batchnumber?: SortOrder
+    approvedamt?: SortOrder
+  }
+
+  export type temp_request_billingsubmissionAvgOrderByAggregateInput = {
+    id?: SortOrder
+  }
+
+  export type temp_request_billingsubmissionMaxOrderByAggregateInput = {
+    id?: SortOrder
+    claimnumber?: SortOrder
+    transaction_no?: SortOrder
+    business_type?: SortOrder
+    ipdopd?: SortOrder
+    hospitalname?: SortOrder
+    username?: SortOrder
+    billingsubmissiondate?: SortOrder
+    invoicenum?: SortOrder
+    invoicedate?: SortOrder
+    batchnumber?: SortOrder
+    approvedamt?: SortOrder
+  }
+
+  export type temp_request_billingsubmissionMinOrderByAggregateInput = {
+    id?: SortOrder
+    claimnumber?: SortOrder
+    transaction_no?: SortOrder
+    business_type?: SortOrder
+    ipdopd?: SortOrder
+    hospitalname?: SortOrder
+    username?: SortOrder
+    billingsubmissiondate?: SortOrder
+    invoicenum?: SortOrder
+    invoicedate?: SortOrder
+    batchnumber?: SortOrder
+    approvedamt?: SortOrder
+  }
+
+  export type temp_request_billingsubmissionSumOrderByAggregateInput = {
+    id?: SortOrder
+  }
+
+  export type temp_request_billingsubmission_processCountOrderByAggregateInput = {
+    id?: SortOrder
+    claimnumber?: SortOrder
+    transaction_no?: SortOrder
+    business_type?: SortOrder
+    ipdopd?: SortOrder
+    billingsubmissiondate?: SortOrder
+    invoicedate?: SortOrder
+    batchnumber?: SortOrder
+    approvedamt?: SortOrder
+    hn?: SortOrder
+    vn?: SortOrder
+    refid?: SortOrder
+    filepath?: SortOrder
+    uploadstatus?: SortOrder
+    totalfile?: SortOrder
+  }
+
+  export type temp_request_billingsubmission_processAvgOrderByAggregateInput = {
+    id?: SortOrder
+    totalfile?: SortOrder
+  }
+
+  export type temp_request_billingsubmission_processMaxOrderByAggregateInput = {
+    id?: SortOrder
+    claimnumber?: SortOrder
+    transaction_no?: SortOrder
+    business_type?: SortOrder
+    ipdopd?: SortOrder
+    billingsubmissiondate?: SortOrder
+    invoicedate?: SortOrder
+    batchnumber?: SortOrder
+    approvedamt?: SortOrder
+    hn?: SortOrder
+    vn?: SortOrder
+    refid?: SortOrder
+    filepath?: SortOrder
+    uploadstatus?: SortOrder
+    totalfile?: SortOrder
+  }
+
+  export type temp_request_billingsubmission_processMinOrderByAggregateInput = {
+    id?: SortOrder
+    claimnumber?: SortOrder
+    transaction_no?: SortOrder
+    business_type?: SortOrder
+    ipdopd?: SortOrder
+    billingsubmissiondate?: SortOrder
+    invoicedate?: SortOrder
+    batchnumber?: SortOrder
+    approvedamt?: SortOrder
+    hn?: SortOrder
+    vn?: SortOrder
+    refid?: SortOrder
+    filepath?: SortOrder
+    uploadstatus?: SortOrder
+    totalfile?: SortOrder
+  }
+
+  export type temp_request_billingsubmission_processSumOrderByAggregateInput = {
+    id?: SortOrder
+    totalfile?: SortOrder
   }
 
   export type insurersCreateNestedOneWithoutAccidentcauseover45daysInput = {
@@ -53201,6 +57239,18 @@ export namespace Prisma {
      * @deprecated Use packagebundleDefaultArgs instead
      */
     export type packagebundleArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = packagebundleDefaultArgs<ExtArgs>
+    /**
+     * @deprecated Use policynumbertransactionsDefaultArgs instead
+     */
+    export type policynumbertransactionsArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = policynumbertransactionsDefaultArgs<ExtArgs>
+    /**
+     * @deprecated Use temp_request_billingsubmissionDefaultArgs instead
+     */
+    export type temp_request_billingsubmissionArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = temp_request_billingsubmissionDefaultArgs<ExtArgs>
+    /**
+     * @deprecated Use temp_request_billingsubmission_processDefaultArgs instead
+     */
+    export type temp_request_billingsubmission_processArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = temp_request_billingsubmission_processDefaultArgs<ExtArgs>
 
   /**
    * Batch Payload for updateMany & deleteMany & createMany

@@ -2772,9 +2772,9 @@ if (xTransactionNo){
       const xHN =queryDiagnosisDto.PatientInfo.HN;
       const xVN =queryDiagnosisDto.PatientInfo.VN;
       const xHaveDiagnosis =Boolean(queryDiagnosisDto.PatientInfo.HaveDiagnosis) || false
-      // console.log('-----^^^^^^----')
-      // console.log(queryDiagnosisDto.PatientInfo.DiagnosisInfo)
-      // console.log('-----^^^^^^----')
+      console.log('-----^^^^^^----')
+      console.log(queryDiagnosisDto.PatientInfo.DiagnosisInfo)
+      console.log('-----^^^^^^----')
 
   let DiagnosisList;
   if (xHaveDiagnosis ==true){
@@ -2808,7 +2808,7 @@ if ( TrakcarepatientInfo.statusCode ==200){
 //#region  'Entries icd10'
 const EntriesfromTrakcare = xQueryDiagnosis.map((item) => ({
   DXCode: item.DxCode,
-  DxName: item.DxName,
+  DxName: item.DxName+' TC',
   DxType: ''
   
 }));
@@ -2816,6 +2816,10 @@ DiagnosisList.push(...EntriesfromTrakcare)
 //#endregion
 }
 //#endregion
+console.log('----- dL----')
+
+console.log(DiagnosisList)
+console.log('111111')
         if (existingProcedures.length > 0) {
           await Promise.all(
               existingProcedures.map(async (diagnosis) => {
@@ -2828,7 +2832,7 @@ DiagnosisList.push(...EntriesfromTrakcare)
           );
       }
 
-  
+  console.log('22222')
           await Promise.all(
             DiagnosisList.map(async (diagnosis) => {
                 return await prismaProgest.diagnosistransactions.create({
@@ -2850,7 +2854,7 @@ DiagnosisList.push(...EntriesfromTrakcare)
       } else {
         DiagnosisList = [];
       }
-     // console.log(xHaveProcedure)
+      console.log('33333')
       
       this.addFormatHTTPStatus(newHttpMessageDto,200,'','')
   }else{
@@ -2872,7 +2876,8 @@ DiagnosisList.push(...EntriesfromTrakcare)
               HTTPStatus:newHttpMessageDto,
               Result:DiagnosisList
         }
-  
+  console.log('---->result diag  ')
+  console.log(newResultSubmitDiagnosisDto)
       return newResultSubmitDiagnosisDto
     }catch(error)
     {

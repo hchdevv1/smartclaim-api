@@ -138,6 +138,8 @@ if (newQueryVisitDatabaseBodyDto.IsIPDDischarge == true){
         IsIPDDischarge:getvisitformDatabase.Result.VisitInfo.IsIPDDischarge,
         AnesthesiaList:getvisitformDatabase.Result.VisitInfo.AnesthesiaList
       }
+      console.log('----XXXX----')
+      console.log(newResultReviewVisitInfoDto)
       console.log('----00000----')
       console.log(newResultReviewVisitInfoDto.AnesthesiaList)
       console.log('----00000----')
@@ -230,12 +232,14 @@ if (newQueryVisitDatabaseBodyDto.IsIPDDischarge == true){
       }
      // console.log(' -----get data from trakcare ----')
     }
+    console.log('----XXXX2----')
+
     let newResultIpdDischargeVisitDto= new ResultIpdDischargeVisitDto();
     newResultIpdDischargeVisitDto={
             HTTPStatus:newHttpMessageDto,
             Result:xResultInfo
       }
-  console.log('newResultIpdDischargeVisitDto')
+  console.log(newResultIpdDischargeVisitDto)
 
   return newResultIpdDischargeVisitDto
   }catch(error)
@@ -2582,6 +2586,7 @@ if (accidentDatabase.Result.AccidentDetailInfo.InjuryDetail) {
 }
 }
 
+console.log('------- START ProcedureRecord------')
 
     const whereConditions = {
     
@@ -2589,25 +2594,41 @@ if (accidentDatabase.Result.AccidentDetailInfo.InjuryDetail) {
       ...(RequesetBody.xRefId ? { refid: { equals: RequesetBody.xRefId } } : {}),
       ...(RequesetBody.xTransactionNo ? { transactionno: { equals: RequesetBody.xTransactionNo } } : {}),
     };
+    console.log(whereConditions)
 let newResultProcedureInfoDto: ResultProcedureInfoDto[] = [];
 const existingProcedureRecord = await prismaProgest.proceduretransactions.findFirst({
   where: whereConditions
 });
 let getIPDDischargeProcedure ;
+console.log('----existingProcedureRecord----')
+console.log(existingProcedureRecord)
 if(existingProcedureRecord){
+  console.log('have procedure')
+  newResultProcedureInfoDto = [{
+    Icd9: existingProcedureRecord.icd9,
+    ProcedureName: existingProcedureRecord.procedurename,
+    ProcedureDate: existingProcedureRecord.proceduredate,
+  }];
   getIPDDischargeProcedure = await this.trakcareService.getOPDDischargeProcedure(RequesetBody.xVN); 
-   if (getIPDDischargeProcedure && getIPDDischargeProcedure.ProcedureInfo && getIPDDischargeProcedure.ProcedureInfo.length > 0) {
+  console.log(getIPDDischargeProcedure)
+   if (existingProcedureRecord && getIPDDischargeProcedure.ProcedureInfo && getIPDDischargeProcedure.ProcedureInfo.length > 0) {
+  /*  console.log('00000')
       newResultProcedureInfoDto= await Promise.all(
         getIPDDischargeProcedure.ProcedureInfo.map(async (item) => {
+          console.log(item)
+          console.log('9999')
+
        return {
-         Icd9: item.Icd9,
-         ProcedureName: item.ProcedureName,
+         Icd9: item.icd9,
+         ProcedureName: item.procedurename,
          ProcedureDate: item.ProcedureDate,
          
        };
      })
-   );
+   );*/
  } else {
+  console.log('111111')
+
  newResultProcedureInfoDto = [{
      Icd9: '',
      ProcedureName: '',
@@ -2615,7 +2636,7 @@ if(existingProcedureRecord){
    }];
  }
 }else{
- // console.log('old procedure')
+  console.log('old procedure')
   // RequesetBody.xRefId  ='ccXwZWYmukJdvzFrWaccN8bNr83caECQjC+vvuEaIKY=';
   // RequesetBody.xTransactionNo  ='5c5aabb3-b919-4ee8-ac42-848ae4d5f55a';
   // RequesetBody.xVN ='O415202-67'
@@ -2661,9 +2682,9 @@ if(existingProcedureRecord){
 }
 */
 }
-// console.log('*******')
-// console.log(getOPDDischargeProcedure.Result)
-// console.log('*******')
+console.log('****newResultProcedureInfoDto***')
+console.log(newResultProcedureInfoDto)
+console.log('***-newResultProcedureInfoDto-****')
  //getOPDDischargeProcedure = await this.trakcareService.getOPDDischargeProcedure(RequesetBody.xVN); 
 
 
@@ -2895,7 +2916,7 @@ let newResultDataJsonDto =new ResultDataJsonDto();
    Pss: newResultPSSInfoDto,
    ConcurrentNote: newResultConcurrentNoteDto
 }
-
+console.log( newResultDataJsonDto.Procedure)
 const newOPDDischargeResponseDto ={
 
   RefId: RequesetBody.xRefId ,

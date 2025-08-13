@@ -82,9 +82,7 @@ export class RetrieveFurtherClaimListService {
             })
           )
       );
-      console.log(responsefromAIA)
-      console.log(responsefromAIA.Data.FurtherClaimList)
-
+     
       const responeInputcode =responsefromAIA.Result.Code
       if (responeInputcode !=='S'){
         this.addFormatHTTPStatus(newHttpMessageDto,400,responsefromAIA.Result.MessageTh,responsefromAIA.Result.MessageTh)
@@ -96,15 +94,16 @@ export class RetrieveFurtherClaimListService {
          Message:responsefromAIA.Result.Message ||'',
          MessageTh:responsefromAIA.Result.MessageTh ||'',
         }
-
+      
         const xFurtherClaimList: FurtherClaimList[] = responsefromAIA.Data.FurtherClaimList 
         ? await Promise.all(
+          
         responsefromAIA.Data.FurtherClaimList.map(async(item) => {
           let furtherclaimvn;
           //const effectiveDate = new Date(item.EffectiveDate);
-          const formattedDscDateTime = new Date(item.DscDateTime).toISOString().split('T')[0];
-          const formattedVisitDateTime = new Date(item.DscDateTime).toISOString().split('T')[0];
-          const formattedAccidentDate = new Date(item.DscDateTime).toISOString().split('T')[0];
+          const formattedDscDateTime = this.formatDateBangkok(item.DscDateTime);
+          const formattedVisitDateTime = this.formatDateBangkok(item.DscDateTime);
+          const formattedAccidentDate  = this.formatDateBangkok(item.AccidentDate);
           const TrakcarepatientInfo = await this.trakcareService.getEpisodeByHN(RequesetBody.xHN, formattedVisitDateTime, 'O');
           if (TrakcarepatientInfo && TrakcarepatientInfo.EpisodeInfo && TrakcarepatientInfo.EpisodeInfo.length > 0) {
             // ดึง VN จากทุกตัวใน EpisodeInfo
@@ -125,7 +124,7 @@ export class RetrieveFurtherClaimListService {
          })
         )
          :[];
-
+       
         let xInsuranceData = new InsuranceData();
         xInsuranceData={
           RefId:responsefromAIA.Data.RefId,
@@ -139,13 +138,14 @@ export class RetrieveFurtherClaimListService {
       } 
       this.addFormatHTTPStatus(newHttpMessageDto,200,'','')
       }
-
+  
    let newResultRetrieveFurtherClaimDto= new ResultRetrieveFurtherClaimDto();
    newResultRetrieveFurtherClaimDto={
          HTTPStatus:newHttpMessageDto,
           Result:xResultInfo
  }
-     
+
+
        return newResultRetrieveFurtherClaimDto
       }catch(error)
       {
@@ -154,6 +154,19 @@ export class RetrieveFurtherClaimListService {
  
  
 }
+ formatDateBangkok = (dateString: string) => {
+  const date = new Date(dateString);
+  
+  // แปลงเวลาตาม Timezone 'Asia/Bangkok'
+  const bangkokDate = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Bangkok',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(date);
+
+  return bangkokDate;
+};
 
   addFormatHTTPStatus(data: HttpMessageDto,inputstatusCode:number,inputmessage:string,inputerror:string):void{  
     if(inputstatusCode !==200){

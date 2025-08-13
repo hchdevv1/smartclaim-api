@@ -466,3 +466,48 @@ model packagebundle {
   billingnetamount String? @db.VarChar(255)
   totalbillamount  String? @db.VarChar(100)
 }
+
+model policynumbertransactions {
+  id               Int     @id @default(autoincrement())
+  refid            String? @db.VarChar(255)
+  hn               String? @db.VarChar(10)
+  vn               String? @db.VarChar(10)
+  policynumber     String? @db.VarChar(255)
+  rulenumber       String? @db.VarChar(255)
+  planname         String? @db.VarChar(100)
+  policynumbertype String? @db.VarChar(255)
+  messageth        String? @db.VarChar(255)
+}
+
+model temp_request_billingsubmission {
+  id                    Int     @id @default(autoincrement())
+  claimnumber           String? @db.VarChar(255)
+  transaction_no        String? @db.VarChar(255)
+  business_type         String? @db.VarChar(255)
+  ipdopd                String? @db.VarChar(255)
+  hospitalname          String? @db.VarChar(255)
+  username              String? @db.VarChar(255)
+  billingsubmissiondate String? @db.VarChar(255)
+  invoicenum            String? @db.VarChar(255)
+  invoicedate           String? @db.VarChar(255)
+  batchnumber           String? @db.VarChar(255)
+  approvedamt           String? @db.VarChar(255)
+}
+
+model temp_request_billingsubmission_process {
+  id                    Int     @id @default(autoincrement())
+  claimnumber           String? @db.VarChar(255)
+  transaction_no        String? @db.VarChar(255)
+  business_type         String? @db.VarChar(255)
+  ipdopd                String? @db.VarChar(255)
+  billingsubmissiondate String? @db.VarChar(255)
+  invoicedate           String? @db.VarChar(255)
+  batchnumber           String? @db.VarChar(255)
+  approvedamt           String? @db.VarChar(255)
+  hn                    String? @db.VarChar(10)
+  vn                    String? @db.VarChar(10)
+  refid                 String? @db.VarChar(255)
+  filepath              String  @db.VarChar(255)
+  uploadstatus          String? @db.VarChar(10)
+  totalfile             Int?
+}

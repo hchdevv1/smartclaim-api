@@ -1,0 +1,138 @@
+[
+    {
+    refid: 'fIxFHuiU6qBHznT2n5uUWXs0Fc+SYCBiR9R2BGL1h6I=',
+    transactionno: '336ffc68-965f-4212-ad3c-eef3da8eb117',
+    hn: '66-005498',
+    vn: 'O327488-68',
+    documentname: 'O327488-68-001-12000.pdf',
+    filepath: './uploads/pdf/1749520062134-18344166.pdf'
+    },
+    {
+    refid: 'KlOt0ege/EEkwOR5+wBo93s0Fc+SYCBiR9R2BGL1h6I=',
+    transactionno: '88a40b54-13f7-498c-ab81-e4458aa0e1c0',
+    hn: '557538-48',
+    vn: 'O327448-68',
+    documentname: 'O327448-68-001-101.pdf',
+    filepath: './uploads/pdf/1749520665801-255216129.pdf'
+    },
+    {
+    refid: 'KlOt0ege/EEkwOR5+wBo93s0Fc+SYCBiR9R2BGL1h6I=',
+    transactionno: '88a40b54-13f7-498c-ab81-e4458aa0e1c0',
+    hn: '557538-48',
+    vn: 'O327448-68',
+    documentname: 'O327448-68-001-1112.pdf',
+    filepath: './uploads/pdf/1749608682365-416937548.pdf'
+    }
+]
+
+ต้องการให้เป็น
+[
+    {
+    refid: 'fIxFHuiU6qBHznT2n5uUWXs0Fc+SYCBiR9R2BGL1h6I=',
+    transactionno: '336ffc68-965f-4212-ad3c-eef3da8eb117',
+    hn: '66-005498',
+    vn: 'O327488-68',
+    documentname: [
+            {
+         documentname: 'O327448-68-001-1112.pdf',
+        filepath: './uploads/pdf/1749520062134-18344166.pdf'
+            }
+        ],
+    },
+    {
+   refid: 'KlOt0ege/EEkwOR5+wBo93s0Fc+SYCBiR9R2BGL1h6I=',
+    transactionno: '88a40b54-13f7-498c-ab81-e4458aa0e1c0',
+    hn: '557538-48',
+    vn: 'O327448-68',
+    documentname: [
+            {
+          documentname: 'O327448-68-001-1112.pdf',
+    filepath: './uploads/pdf/1749608682365-416937548.pdf'
+            },
+            {
+           documentname: 'O327448-68-001-101.pdf',
+    filepath: './uploads/pdf/1749520665801-255216129.pdf'
+            }
+        ],
+    },
+]
+
+แก้ไข code ใหม่
+
+ปัจจุบัน result  ที่ได้
+{
+  RefId: 'RequesetBody.xRefId',
+  TransactionNo: undefined,
+  Username: 'api025',
+  HospitalCode: 'xl+rXadSPbnL/1FmV8k9UA==',
+  InsurerCode: 13,
+  ElectronicSignature: '',
+  DataJsonType: 3,
+  DataJson: {},
+  InvoiceNumber: '',
+  AttachDocList: [
+        {
+      Base64Data: 'EncryptDocument',
+      DocName: 'O327488-68-001-12000.pdf'
+        },
+        {
+      Base64Data: 'EncryptDocument',
+      DocName: 'O327488-68-001-200.pdf'
+        },
+        {
+      Base64Data: 'EncryptDocument',
+      DocName: 'O327448-68-001-101.pdf'
+        },
+        {
+      Base64Data: 'EncryptDocument',
+      DocName: 'O327448-68-001-1112.pdf'
+        }
+    ]
+}
+
+
+[
+    {
+  RefId: : 'KlOt0ege/EEkwOR5+wBo93s0Fc+SYCBiR9R2BGL1h6I=',
+  TransactionNo: '88a40b54-13f7-498c-ab81-e4458aa0e1c0',
+        ,
+  Username: 'api025',
+  HospitalCode: 'xl+rXadSPbnL/1FmV8k9UA==',
+  InsurerCode: 13,
+  ElectronicSignature: '',
+  DataJsonType: 3,
+  DataJson: {},
+  InvoiceNumber: '',
+  AttachDocList: [
+            {
+      Base64Data: 'EncryptDocument',
+      DocName: 'O327488-68-001-12000.pdf'
+            },
+            {
+      Base64Data: 'EncryptDocument',
+      DocName: 'O327488-68-001-200.pdf'
+            },
+        ]
+    },
+    {
+    RefId: 'fIxFHuiU6qBHznT2n5uUWXs0Fc+SYCBiR9R2BGL1h6I=',
+    TransactionNo: '336ffc68-965f-4212-ad3c-eef3da8eb117',
+  Username: 'api025',
+  HospitalCode: 'xl+rXadSPbnL/1FmV8k9UA==',
+  InsurerCode: 13,
+  ElectronicSignature: '',
+  DataJsonType: 3,
+  DataJson: {},
+  InvoiceNumber: '',
+  AttachDocList: [
+            {
+      Base64Data: 'EncryptDocument',
+      DocName: 'O327448-68-001-101.pdf'
+            },
+            {
+      Base64Data: 'EncryptDocument',
+      DocName: 'O327448-68-001-1112.pdf'
+            }
+        ]
+    }
+]

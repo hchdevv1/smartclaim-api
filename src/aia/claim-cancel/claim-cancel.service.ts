@@ -144,8 +144,7 @@ if (existingRecord) {
         },
       });
       if (existingRecord) {
-      
-        await prismaProgest.transactionclaim.update({
+         await prismaProgest.transactionclaim.update({
           where: {
             id: existingRecord.id, // Use the ID of the existing record
           },

@@ -519,6 +519,51 @@ exports.Prisma.PackagebundleScalarFieldEnum = {
   totalbillamount: 'totalbillamount'
 };
 
+exports.Prisma.PolicynumbertransactionsScalarFieldEnum = {
+  id: 'id',
+  refid: 'refid',
+  hn: 'hn',
+  vn: 'vn',
+  policynumber: 'policynumber',
+  rulenumber: 'rulenumber',
+  planname: 'planname',
+  policynumbertype: 'policynumbertype',
+  messageth: 'messageth'
+};
+
+exports.Prisma.Temp_request_billingsubmissionScalarFieldEnum = {
+  id: 'id',
+  claimnumber: 'claimnumber',
+  transaction_no: 'transaction_no',
+  business_type: 'business_type',
+  ipdopd: 'ipdopd',
+  hospitalname: 'hospitalname',
+  username: 'username',
+  billingsubmissiondate: 'billingsubmissiondate',
+  invoicenum: 'invoicenum',
+  invoicedate: 'invoicedate',
+  batchnumber: 'batchnumber',
+  approvedamt: 'approvedamt'
+};
+
+exports.Prisma.Temp_request_billingsubmission_processScalarFieldEnum = {
+  id: 'id',
+  claimnumber: 'claimnumber',
+  transaction_no: 'transaction_no',
+  business_type: 'business_type',
+  ipdopd: 'ipdopd',
+  billingsubmissiondate: 'billingsubmissiondate',
+  invoicedate: 'invoicedate',
+  batchnumber: 'batchnumber',
+  approvedamt: 'approvedamt',
+  hn: 'hn',
+  vn: 'vn',
+  refid: 'refid',
+  filepath: 'filepath',
+  uploadstatus: 'uploadstatus',
+  totalfile: 'totalfile'
+};
+
 exports.Prisma.SortOrder = {
   asc: 'asc',
   desc: 'desc'
@@ -566,7 +611,10 @@ exports.Prisma.ModelName = {
   preauthnotetransactions: 'preauthnotetransactions',
   prebillingtransactions: 'prebillingtransactions',
   servicesetting_illnesstype: 'servicesetting_illnesstype',
-  packagebundle: 'packagebundle'
+  packagebundle: 'packagebundle',
+  policynumbertransactions: 'policynumbertransactions',
+  temp_request_billingsubmission: 'temp_request_billingsubmission',
+  temp_request_billingsubmission_process: 'temp_request_billingsubmission_process'
 };
 
 /**
